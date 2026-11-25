@@ -46,7 +46,7 @@ def chat(pesan_sistem, pesan_pengguna, format_json=False):
         ],
         "stream": False,
         "think": False,
-        "options": {"temperature": config.TEMPERATURE},
+        "options": {"temperature": config.TEMPERATURE, "num_ctx": config.NUM_CTX, "num_predict": config.NUM_PREDICT},
     }
     if format_json:
         payload["format"] = "json"
