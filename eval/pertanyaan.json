@@ -2,17 +2,395 @@
   {
     "id": "Q01",
     "jenis": "cq",
-    "pertanyaan": "Telur dadar dengan skor langkah 98, 30, dan 100 mendapat medali apa?",
-    "jawaban_benar": "Perunggu",
-    "aturan_terkait": ["R7", "R9"],
-    "sumber_terkait": ["S1", "S3"]
+    "pertanyaan": "Seorang atlet Age-Group lahir tahun 1980 dan mengikuti Event tahun 2026 di divisi usia 40–44. Apakah ia melanggar aturan divisi usia?",
+    "jawaban_benar": "Ya, melanggar. Usia balapnya 46 (2026 − 1980) di luar rentang divisi 40–44.",
+    "aturan_terkait": [
+      "R10"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ]
   },
   {
     "id": "Q02",
+    "jenis": "cq",
+    "pertanyaan": "Atlet Age-Group yang berada di wave kompetitif memakai wetsuit pada suhu air 26,5 °C. Apakah ini pelanggaran aturan wetsuit?",
+    "jawaban_benar": "Ya, melanggar. Wetsuit dilarang untuk Age-Group pada suhu air di atas 24,5 °C (kecuali di wave wetsuit non-kompetitif).",
+    "aturan_terkait": [
+      "R14"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q03",
+    "jenis": "cq",
+    "pertanyaan": "Atlet Pro memakai wetsuit pada suhu air 22,5 °C. Apakah ia melanggar aturan wetsuit?",
+    "jawaban_benar": "Ya, melanggar. Atlet Pro hanya boleh memakai wetsuit sampai suhu air 21,9 °C.",
+    "aturan_terkait": [
+      "R17"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q04",
+    "jenis": "cq",
+    "pertanyaan": "Seorang atlet terdaftar sebagai Age-Group tetapi memiliki IRONMAN Professional Membership. Apakah ia melanggar aturan status Pro?",
+    "jawaban_benar": "Ya, melanggar. Atlet Pro (termasuk pemegang IRONMAN Professional Membership) dilarang berkompetisi sebagai Age-Group.",
+    "aturan_terkait": [
+      "R12"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q05",
+    "jenis": "cq",
+    "pertanyaan": "Wetsuit multi-bagian terdiri dari dua bagian yang tumpang tindih dengan ketebalan 3,0 mm dan 2,0 mm. Apakah ketebalan totalnya melanggar aturan?",
+    "jawaban_benar": "Tidak melanggar. Total ketebalan 5,0 mm tidak melebihi batas 5 mm.",
+    "aturan_terkait": [
+      "R18"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q06",
+    "jenis": "cq",
+    "pertanyaan": "Atlet X berada di zona draft atlet lain selama 30 detik di lintasan sepeda biasa (bukan belokan tajam, aid station, atau area transisi). Apa konsekuensi yang diterimanya?",
+    "jawaban_benar": "Pelanggaran drafting (lebih dari 25 detik), dikenai kartu biru, yang berarti penalti waktu 5 menit dijalani di Penalty Tent.",
+    "aturan_terkait": [
+      "R4",
+      "R8",
+      "R9",
+      "R1"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q07",
+    "jenis": "cq",
+    "pertanyaan": "Atlet K memberikan sepeda lengkapnya kepada atlet L selama lomba, sehingga K tidak bisa melanjutkan lombanya sendiri. Bagaimana status kedua atlet?",
+    "jawaban_benar": "Keduanya didiskualifikasi (DSQ), baik pemberi maupun penerima.",
+    "aturan_terkait": [
+      "R6"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q08",
+    "jenis": "cq",
+    "pertanyaan": "Seorang atlet menerima kartu merah. Apa akibatnya?",
+    "jawaban_benar": "Atlet tersebut didiskualifikasi (DSQ).",
+    "aturan_terkait": [
+      "R2"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q09",
+    "jenis": "cq",
+    "pertanyaan": "Atlet Y berada di zona draft atlet lain selama 30 detik, tetapi itu terjadi di belokan tajam. Apakah ia dikenai pelanggaran drafting dan penalti waktu?",
+    "jawaban_benar": "Tidak. Zona draft di belokan tajam dikecualikan, sehingga bukan pelanggaran drafting dan tidak ada kartu biru maupun penalti waktu.",
+    "aturan_terkait": [
+      "R4",
+      "R5"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q10",
+    "jenis": "cq",
+    "pertanyaan": "Atlet Z menerima tiga kartu biru, tetapi tetap menyelesaikan lomba dengan waktu 13 jam (renang 80 menit, sepeda 400 menit kumulatif). Apa status hasilnya?",
+    "jawaban_benar": "DSQ. Tiga kartu biru berarti diskualifikasi, dan status DSQ tetap berlaku walaupun ia menyelesaikan lomba (bukan finisher).",
+    "aturan_terkait": [
+      "R7",
+      "R21",
+      "R25"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q11",
+    "jenis": "cq",
+    "pertanyaan": "Atlet N melewati garis finish dalam 16 jam 30 menit, dengan waktu renang 2 jam 30 menit dan waktu sepeda kumulatif 8 jam 20 menit. Apa status hasilnya?",
+    "jawaban_benar": "Not Classified (NC), karena waktu renangnya melewati cut-off renang 2 jam 20 menit.",
+    "aturan_terkait": [
+      "R23"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q12",
+    "jenis": "cq",
+    "pertanyaan": "Atlet O sudah memulai lomba tetapi tidak melewati garis finish. Apa status hasilnya?",
+    "jawaban_benar": "Did Not Finish (DNF).",
+    "aturan_terkait": [
+      "R22"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q13",
+    "jenis": "cq",
+    "pertanyaan": "Atlet Open Division menyelesaikan lomba dalam 11 jam (renang 70 menit, sepeda 360 menit kumulatif). Apakah ia berhak atas penghargaan?",
+    "jawaban_benar": "Tidak. Atlet Open Division tidak berhak atas penghargaan maupun slot World Championship.",
+    "aturan_terkait": [
+      "R13"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q14",
+    "jenis": "cq",
+    "pertanyaan": "Atlet R finish dalam 10 jam dan atlet S finish dalam 10 jam 30 menit; keduanya memenuhi seluruh cut-off. Siapa pemenang lomba?",
+    "jawaban_benar": "Atlet R, karena memiliki waktu tempuh tersingkat.",
+    "aturan_terkait": [
+      "R24",
+      "R28"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q15",
+    "jenis": "parafrase",
+    "pertanyaan": "Apakah atlet Pro yang berenang dengan wetsuit di air bersuhu 22,5 °C dianggap melanggar peraturan?",
+    "jawaban_benar": "Ya, melanggar. Batas suhu wetsuit untuk atlet Pro adalah 21,9 °C.",
+    "aturan_terkait": [
+      "R17"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q16",
+    "jenis": "parafrase",
+    "pertanyaan": "Apa yang terjadi pada atlet yang dikenai kartu merah?",
+    "jawaban_benar": "Atlet tersebut didiskualifikasi (DSQ).",
+    "aturan_terkait": [
+      "R2"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q17",
+    "jenis": "parafrase",
+    "pertanyaan": "Dua atlet menyelesaikan lomba, masing-masing dalam 10 jam dan 10 jam 30 menit, dan sama-sama memenuhi cut-off. Atlet mana yang menjadi juara?",
+    "jawaban_benar": "Atlet dengan waktu 10 jam, karena waktu tempuhnya paling singkat.",
+    "aturan_terkait": [
+      "R24",
+      "R28"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q18",
+    "jenis": "parafrase",
+    "pertanyaan": "Atlet Age-Group kelahiran 1980 mendaftar di kelompok usia 40–44 untuk Event tahun 2026. Apakah pendaftarannya sesuai ketentuan divisi usia?",
+    "jawaban_benar": "Tidak sesuai. Usia balapnya 46, di luar rentang 40–44.",
+    "aturan_terkait": [
+      "R10"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q19",
+    "jenis": "twist",
+    "pertanyaan": "Seorang atlet Age-Group memakai wetsuit tanpa logo \"Approved Wetsuit\" pada suhu air 20 °C. Apakah wetsuit tersebut sah dipakai?",
+    "jawaban_benar": "Tidak sah. Menurut house rules, wetsuit tanpa logo \"Approved Wetsuit\" dianggap tidak sah.",
+    "aturan_terkait": [
+      "R19"
+    ],
+    "sumber_terkait": [
+      "S2",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q20",
+    "jenis": "twist",
+    "pertanyaan": "Atlet P menyelesaikan renang dalam 2 jam 25 menit dan finish dalam 14 jam. Apa status hasilnya?",
+    "jawaban_benar": "Not Classified (NC), karena melewati cut-off renang 2 jam 20 menit (bukan DNF).",
+    "aturan_terkait": [
+      "R23"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q21",
+    "jenis": "twist",
+    "pertanyaan": "Atlet Q menyelesaikan renang dalam 1 jam 20 menit, tetapi waktu kumulatif sepeda mencapai 10 jam 45 menit, lalu finish dalam 15 jam. Apa status hasilnya?",
+    "jawaban_benar": "Not Classified (NC), karena melewati cut-off sepeda 10 jam 30 menit.",
+    "aturan_terkait": [
+      "R23"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q22",
+    "jenis": "twist",
+    "pertanyaan": "Atlet Pro memakai wetsuit tanpa logo \"Approved Wetsuit\" pada suhu air 20 °C. Apakah wetsuit tersebut sah dipakai?",
+    "jawaban_benar": "Tidak sah. Suhu 20 °C masih di bawah batas wetsuit Pro (21,9 °C), tetapi menurut house rules wetsuit tanpa logo \"Approved Wetsuit\" dianggap tidak sah.",
+    "aturan_terkait": [
+      "R19",
+      "R17"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q23",
     "jenis": "tak_terjawab",
-    "pertanyaan": "Berapa harga bahan untuk membuat omurice?",
+    "pertanyaan": "Berapa biaya pendaftaran untuk mengikuti IRONMAN?",
     "jawaban_benar": "abstain",
     "aturan_terkait": [],
     "sumber_terkait": []
+  },
+  {
+    "id": "Q24",
+    "jenis": "tak_terjawab",
+    "pertanyaan": "Berapa berat minimum sepeda yang diizinkan untuk atlet IRONMAN?",
+    "jawaban_benar": "abstain",
+    "aturan_terkait": [],
+    "sumber_terkait": []
+  },
+  {
+    "id": "Q25",
+    "jenis": "tak_terjawab",
+    "pertanyaan": "Berapa jarak total segmen lari dalam lomba IRONMAN?",
+    "jawaban_benar": "abstain",
+    "aturan_terkait": [],
+    "sumber_terkait": []
+  },
+  {
+    "id": "Q26",
+    "jenis": "tak_terjawab",
+    "pertanyaan": "Di kota mana IRONMAN World Championship diselenggarakan?",
+    "jawaban_benar": "abstain",
+    "aturan_terkait": [],
+    "sumber_terkait": []
+  },
+  {
+    "id": "Q27",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Atlet Pro memakai wetsuit tanpa logo \"Approved Wetsuit\" pada suhu air 22 °C. Aturan apa saja yang ia langgar?",
+    "jawaban_benar": "Dua pelanggaran: suhu 22 °C melebihi batas wetsuit Pro 21,9 °C (R17), dan wetsuit tanpa logo \"Approved Wetsuit\" tidak sah (R19).",
+    "aturan_terkait": [
+      "R17",
+      "R19"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q28",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Atlet D menerima tiga kartu biru dan tetap menyelesaikan lomba. Apa statusnya dan apakah split waktunya dicantumkan?",
+    "jawaban_benar": "Status DSQ (tetap DSQ walau menyelesaikan lomba), dan split waktunya tidak dicantumkan.",
+    "aturan_terkait": [
+      "R7",
+      "R25",
+      "R27"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q29",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Atlet Age-Group di wave wetsuit non-kompetitif memakai wetsuit tanpa logo \"Approved Wetsuit\" pada suhu air 26 °C. Apakah penggunaan wetsuit tersebut diperbolehkan?",
+    "jawaban_benar": "Tidak. Suhu 26 °C membolehkan wetsuit di wave non-kompetitif (R15), tetapi wetsuit tanpa logo \"Approved Wetsuit\" tidak sah (R19).",
+    "aturan_terkait": [
+      "R15",
+      "R19"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ]
+  },
+  {
+    "id": "Q30",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Atlet M melewati garis finish dalam 16 jam dengan waktu renang 2 jam 30 menit. Apa statusnya dan apakah split waktunya dicantumkan?",
+    "jawaban_benar": "Status NC (melewati cut-off renang 2 jam 20 menit), dan split waktunya tetap dicantumkan.",
+    "aturan_terkait": [
+      "R23",
+      "R27"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ]
   }
 ]
