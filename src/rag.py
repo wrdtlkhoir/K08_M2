@@ -131,15 +131,16 @@ Cara menjawab:
 4. Hanya pakai ID chunk yang benar-benar ada di konteks dan benar-benar mendukung klaim. Jangan mengarang ID chunk atau ID aturan.
 5. Tulis jawaban, klaim, dan alasan dalam bahasa Indonesia. Jawaban akhir singkat dan langsung menjawab pertanyaan.
 6. Setiap klaim maksimal dua kalimat dan hanya berisi fakta atau kesimpulan, bukan proses berpikir. Jangan menulis keraguan, koreksi diri, atau catatan di dalam JSON.
+7. Tulis "langkah_penalaran" LEBIH DULU, baru "jawaban". Isi "jawaban" harus sama persis dengan kesimpulan akhir pada langkah_penalaran dan tidak boleh bertentangan dengan langkah mana pun.
 
 Keluarkan HANYA JSON dengan format berikut:
 {
   "abstain": false,
-  "jawaban": "jawaban singkat",
   "langkah_penalaran": [
     {"klaim": "fakta atau kesimpulan antara", "sitasi": ["S3_c07"], "aturan": "R7"},
     {"klaim": "kesimpulan akhir", "sitasi": ["S1_c29"], "aturan": null}
   ],
+  "jawaban": "jawaban singkat yang sama dengan kesimpulan akhir langkah_penalaran",
   "sitasi": ["S3_c07", "S1_c29"]
 }"""
 
