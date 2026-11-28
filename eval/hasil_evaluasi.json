@@ -1,0 +1,1790 @@
+[
+  {
+    "id": "Q01",
+    "jenis": "cq",
+    "pertanyaan": "Seorang atlet Age-Group lahir tahun 1980 dan mengikuti Event tahun 2026 di divisi usia 40–44. Apakah ia melanggar aturan divisi usia?",
+    "jawaban_benar": "Ya, melanggar. Usia balapnya 46 (2026 − 1980) di luar rentang divisi 40–44.",
+    "aturan_terkait": [
+      "R10"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Seorang atlet Age-Group lahir tahun 1980 dan mengikuti Event tahun 2026 di divisi usia 40–44. Apakah ia melanggar aturan divisi usia?",
+      "jawaban": "Ya, ia melanggar aturan divisi usia karena usia balapnya adalah 46 tahun, yang tidak termasuk dalam rentang usia 40–44.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c10",
+        "S1_c09"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Usia balap atlet lahir tahun 1980 pada Event tahun 2026 adalah 2026 − 1980 = 46 tahun.",
+          "sitasi": [
+            "S3_c10"
+          ],
+          "aturan": "R10"
+        },
+        {
+          "klaim": "Divisi usia 40–44 mencakup usia 46 tahun karena 46 > 44, sehingga atlet tidak berada dalam rentang usia yang sesuai.",
+          "sitasi": [
+            "S3_c10"
+          ],
+          "aturan": "R10"
+        },
+        {
+          "klaim": "Atlet yang berusia di luar rentang usia divisi tidak memenuhi syarat untuk berkompetisi di divisi tersebut.",
+          "sitasi": [
+            "S1_c09"
+          ],
+          "aturan": "R10"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c10",
+        "S3_c12",
+        "S3_c11",
+        "S3_c26",
+        "S1_c09"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Tidak, ia tidak melanggar aturan divisi usia.\n\nPenjelasan:  \nAtlet lahir tahun 1980, maka pada tahun 2026 usianya adalah:  \n2026 - 1980 = 46 tahun.\n\nDivisi usia 40–44 berarti usia maksimal 44 tahun.  \nKarena usia atlet adalah 46 tahun, maka ia **melebihi** batas usia divisi 40–44.\n\nJadi, **ia melanggar aturan divisi usia**.\n\n✅ Jawaban: **Ya, ia melanggar aturan divisi usia.**",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": "classify('P_A', age_division_violation)",
+    "hasil_prolog": "true (explain: r10, derive_racing_age, has_atlet)",
+    "benar_prolog": true
+  },
+  {
+    "id": "Q02",
+    "jenis": "cq",
+    "pertanyaan": "Atlet Age-Group yang berada di wave kompetitif memakai wetsuit pada suhu air 26,5 °C. Apakah ini pelanggaran aturan wetsuit?",
+    "jawaban_benar": "Ya, melanggar. Wetsuit dilarang untuk Age-Group pada suhu air di atas 24,5 °C (kecuali di wave wetsuit non-kompetitif).",
+    "aturan_terkait": [
+      "R14"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Atlet Age-Group yang berada di wave kompetitif memakai wetsuit pada suhu air 26,5 °C. Apakah ini pelanggaran aturan wetsuit?",
+      "jawaban": "Ya, ini pelanggaran aturan wetsuit karena atlet Age-Group dilarang memakai wetsuit pada suhu air di atas 24,5 °C dalam wave kompetitif.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c14",
+        "S1_c37",
+        "S3_c15"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet Age-Group dilarang memakai wetsuit pada suhu air > 24,5 °C dalam wave kompetitif sesuai aturan R14.",
+          "sitasi": [
+            "S3_c14"
+          ],
+          "aturan": "R14"
+        },
+        {
+          "klaim": "Suhu air 26,5 °C lebih tinggi dari 24,5 °C dan berada di bawah 28,8 °C, sehingga memenuhi kondisi yang dilarang dalam wave kompetitif.",
+          "sitasi": [
+            "S3_c14",
+            "S1_c37"
+          ],
+          "aturan": "R14"
+        },
+        {
+          "klaim": "Pemakaian wetsuit oleh atlet Age-Group di wave kompetitif pada suhu > 24,5 °C tidak diizinkan meskipun ada kebijakan wetsuit non-kompetitif.",
+          "sitasi": [
+            "S3_c15"
+          ],
+          "aturan": "R15"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c15",
+        "S3_c14",
+        "S3_c17",
+        "S3_c16",
+        "S1_c37"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Tidak, ini bukan pelanggaran aturan wetsuit.\n\nPada suhu air 26,5 °C, penggunaan wetsuit masih diizinkan karena suhu tersebut belum mencapai batas bawah yang menurunkan kebutuhan akan wetsuit (biasanya di bawah 20 °C). Aturan wetsuit dalam kompetisi umumnya memperbolehkan penggunaan wetsuit pada suhu air di atas 20 °C, tergantung pada kategori dan kebijakan kompetisi tertentu.\n\nJadi, karena suhu air 26,5 °C di atas 20 °C, maka penggunaan wetsuit oleh atlet age-group di wave kompetitif **tidak melanggar aturan**.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": "classify('P_E', wetsuit_temperature_violation)",
+    "hasil_prolog": "true (explain: r14, derive_wetsuit_water_temperature)",
+    "benar_prolog": true
+  },
+  {
+    "id": "Q03",
+    "jenis": "cq",
+    "pertanyaan": "Atlet Pro memakai wetsuit pada suhu air 22,5 °C. Apakah ia melanggar aturan wetsuit?",
+    "jawaban_benar": "Ya, melanggar. Atlet Pro hanya boleh memakai wetsuit sampai suhu air 21,9 °C.",
+    "aturan_terkait": [
+      "R17"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Atlet Pro memakai wetsuit pada suhu air 22,5 °C. Apakah ia melanggar aturan wetsuit?",
+      "jawaban": "Ya, atlet Pro melanggar aturan wetsuit.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c17",
+        "S1_c37"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet Pro dilarang memakai wetsuit pada suhu air lebih dari 21,9 °C sesuai aturan R17.",
+          "sitasi": [
+            "S3_c17"
+          ],
+          "aturan": "R17"
+        },
+        {
+          "klaim": "Suhu air 22,5 °C melebihi batas 21,9 °C yang diperbolehkan untuk atlet Pro.",
+          "sitasi": [
+            "S1_c37"
+          ],
+          "aturan": "R17"
+        },
+        {
+          "klaim": "Karena suhu air 22,5 °C > 21,9 °C, maka atlet Pro melanggar aturan wetsuit.",
+          "sitasi": [
+            "S3_c17",
+            "S1_c37"
+          ],
+          "aturan": "R17"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c17",
+        "S3_c14",
+        "S3_c16",
+        "S3_c15",
+        "S1_c37"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Tidak, atlet Pro tidak melanggar aturan wetsuit karena wetsuit dapat digunakan pada suhu air 22,5 °C. Aturan wetsuit biasanya mengizinkan penggunaan wetsuit pada suhu air di bawah 24 °C, sehingga suhu 22,5 °C masih dalam batas yang diperbolehkan.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": "classify('P_G', wetsuit_temperature_violation)",
+    "hasil_prolog": "true (explain: r17, derive_pro_participation, derive_wetsuit_water_temperature)",
+    "benar_prolog": true
+  },
+  {
+    "id": "Q04",
+    "jenis": "cq",
+    "pertanyaan": "Seorang atlet terdaftar sebagai Age-Group tetapi memiliki IRONMAN Professional Membership. Apakah ia melanggar aturan status Pro?",
+    "jawaban_benar": "Ya, melanggar. Atlet Pro (termasuk pemegang IRONMAN Professional Membership) dilarang berkompetisi sebagai Age-Group.",
+    "aturan_terkait": [
+      "R12"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Seorang atlet terdaftar sebagai Age-Group tetapi memiliki IRONMAN Professional Membership. Apakah ia melanggar aturan status Pro?",
+      "jawaban": "Ya, ia melanggar aturan status Pro.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c12",
+        "S1_c19"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet dengan IRONMAN Professional Membership dilarang berkompetisi sebagai Age-Group sesuai aturan R12.",
+          "sitasi": [
+            "S3_c12"
+          ],
+          "aturan": "R12"
+        },
+        {
+          "klaim": "Aturan S1_c19 menyatakan bahwa atlet dengan IRONMAN Professional Membership dilarang berlomba sebagai age-group di semua acara IRONMAN atau IRONMAN 70.3.",
+          "sitasi": [
+            "S1_c19"
+          ],
+          "aturan": null
+        },
+        {
+          "klaim": "Karena atlet memiliki IRONMAN Professional Membership, maka ia termasuk dalam kelompok yang dilarang berkompetisi sebagai age-group sesuai aturan R12 dan S1_c19.",
+          "sitasi": [
+            "S3_c12",
+            "S1_c19"
+          ],
+          "aturan": "R12"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c12",
+        "S1_c19",
+        "S1_c08",
+        "S1_c07",
+        "S1_c20"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Tidak, ia tidak melanggar aturan status Pro.  \n\nSeorang atlet yang terdaftar sebagai Age-Group tetap dapat memiliki IRONMAN Professional Membership, karena status profesional (Pro) dalam IRONMAN tidak secara otomatis mengharuskan ia untuk berpartisipasi dalam kategori Pro dalam perlombaan. Status Pro Membership adalah keanggotaan profesional yang memberikan hak dan manfaat tertentu, tetapi tidak mengharuskan atlet untuk berlomba dalam kategori Pro.  \n\nNamun, jika atlet tersebut berlomba dalam kejuaraan yang memerlukan kategori Pro (misalnya, lomba dengan kriteria kinerja tertentu), maka ia harus memenuhi syarat sebagai peserta Pro.  \n\nJadi, **tidak ada pelanggaran** selama tidak ada kegiatan lomba yang memerlukan kategori Pro dan atlet tersebut tidak memenuhi syarat sebagai peserta Pro dalam kejuaraan tersebut.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": "classify('P_C', pro_age_group_violation)",
+    "hasil_prolog": "true (explain: r12, participates_in)",
+    "benar_prolog": true
+  },
+  {
+    "id": "Q05",
+    "jenis": "cq",
+    "pertanyaan": "Wetsuit multi-bagian terdiri dari dua bagian yang tumpang tindih dengan ketebalan 3,0 mm dan 2,0 mm. Apakah ketebalan totalnya melanggar aturan?",
+    "jawaban_benar": "Tidak melanggar. Total ketebalan 5,0 mm tidak melebihi batas 5 mm.",
+    "aturan_terkait": [
+      "R18"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Wetsuit multi-bagian terdiri dari dua bagian yang tumpang tindih dengan ketebalan 3,0 mm dan 2,0 mm. Apakah ketebalan totalnya melanggar aturan?",
+      "jawaban": "Ya, ketebalan totalnya melanggar aturan.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c18"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Ketebalan total wetsuit multi-bagian dihitung berdasarkan ketebalan bagian yang tumpang tindih.",
+          "sitasi": [
+            "S3_c18"
+          ],
+          "aturan": "R18"
+        },
+        {
+          "klaim": "Ketebalan tumpang tindih adalah jumlah ketebalan bagian yang saling tumpang tindih, yaitu 3,0 mm + 2,0 mm = 5,0 mm.",
+          "sitasi": [
+            "S3_c18"
+          ],
+          "aturan": "R18"
+        },
+        {
+          "klaim": "Total ketebalan tumpang tindih (5,0 mm) melebihi batas maksimal 5 mm yang diperbolehkan.",
+          "sitasi": [
+            "S3_c18"
+          ],
+          "aturan": "R18"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c18",
+        "S3_c17",
+        "S1_c38",
+        "S3_c16",
+        "S3_c14"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Tidak, ketebalan totalnya tidak melanggar aturan.\n\nKetebalan total = 3,0 mm + 2,0 mm = 5,0 mm.\n\nJika aturan mengatakan bahwa ketebalan maksimal adalah 5,0 mm, maka 5,0 mm **tidak melanggar** aturan.  \nNamun, jika aturan mengharuskan ketebalan **kurang dari** 5,0 mm, maka **melanggar**.\n\nKarena pertanyaannya tidak menyebutkan aturan spesifik, maka **diasumsikan tidak melanggar** berdasarkan ketebalan yang diberikan.\n\n✅ Jawaban: Tidak, ketebalan totalnya tidak melanggar aturan.",
+    "benar_rag": false,
+    "benar_tanpa_retrieval": true,
+    "kategori_kesalahan": "penalaran_salah",
+    "catatan": "RAG salah: penalaran keliru (5,0 mm dianggap melebihi batas 5 mm).",
+    "kueri_prolog": "classify('P_W1', wetsuit_thickness_violation)",
+    "hasil_prolog": "false (why_not: r18 gagal pada 2.0>5)",
+    "benar_prolog": true
+  },
+  {
+    "id": "Q06",
+    "jenis": "cq",
+    "pertanyaan": "Atlet X berada di zona draft atlet lain selama 30 detik di lintasan sepeda biasa (bukan belokan tajam, aid station, atau area transisi). Apa konsekuensi yang diterimanya?",
+    "jawaban_benar": "Pelanggaran drafting (lebih dari 25 detik), dikenai kartu biru, yang berarti penalti waktu 5 menit dijalani di Penalty Tent.",
+    "aturan_terkait": [
+      "R4",
+      "R8",
+      "R9",
+      "R1"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Atlet X berada di zona draft atlet lain selama 30 detik di lintasan sepeda biasa (bukan belokan tajam, aid station, atau area transisi). Apa konsekuensi yang diterimanya?",
+      "jawaban": "Atlet X dikenai pelanggaran drafting dengan sanksi 5 menit waktu penalti.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c04",
+        "S3_c05",
+        "S1_c54"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet X berada di zona draft selama lebih dari 25 detik di lintasan sepeda biasa, yang merupakan pelanggaran terhadap aturan drafting.",
+          "sitasi": [
+            "S3_c04"
+          ],
+          "aturan": "R4"
+        },
+        {
+          "klaim": "Kondisi tidak termasuk pengecualian seperti masuk aid station, belokan tajam, atau area transisi, sehingga aturan pengecualian tidak berlaku.",
+          "sitasi": [
+            "S3_c05"
+          ],
+          "aturan": "R5"
+        },
+        {
+          "klaim": "Karena waktu di zona draft melebihi 25 detik dan tidak ada pengecualian yang berlaku, atlet X dikenai pelanggaran drafting.",
+          "sitasi": [
+            "S1_c54"
+          ],
+          "aturan": "R4"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c04",
+        "S1_c55",
+        "S3_c05",
+        "S1_c54",
+        "S3_c23"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Atlet X tidak mendapatkan konsekuensi apa pun karena berada di zona draft selama 30 detik di lintasan sepeda biasa, asalkan tidak melanggar aturan resmi seperti menarik atau mengikat atlet lain secara aktif. Dalam aturan kejuaraan sepeda, draft (pengikatan atau berada di belakang atlet lain) diizinkan selama tidak melanggar keamanan atau keadilan. Jadi, tidak ada denda atau sanksi.",
+    "benar_rag": false,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": "retrieval_gagal",
+    "catatan": "RAG tidak lengkap: menyebut pelanggaran drafting + penalti 5 menit, tetapi tidak menyebut kartu biru dan Penalty Tent. Chunk R8, R9, R1 (S3_c08, S3_c09, S3_c01) tidak terambil. Angka 5 menit juga tidak muncul di langkah_penalaran.",
+    "kueri_prolog": "classify('P_X', menjalani_penalti_di_penalty_tent)",
+    "hasil_prolog": "true (explain: r1, r9, r8, r4)",
+    "benar_prolog": true
+  },
+  {
+    "id": "Q07",
+    "jenis": "cq",
+    "pertanyaan": "Atlet K memberikan sepeda lengkapnya kepada atlet L selama lomba, sehingga K tidak bisa melanjutkan lombanya sendiri. Bagaimana status kedua atlet?",
+    "jawaban_benar": "Keduanya didiskualifikasi (DSQ), baik pemberi maupun penerima.",
+    "aturan_terkait": [
+      "R6"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Atlet K memberikan sepeda lengkapnya kepada atlet L selama lomba, sehingga K tidak bisa melanjutkan lombanya sendiri. Bagaimana status kedua atlet?",
+      "jawaban": "Kedua atlet didiskualifikasi (DSQ).",
+      "abstain": false,
+      "sitasi": [
+        "S3_c06"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet K memberikan sepeda lengkapnya kepada atlet L, yang merupakan tindakan yang dilarang menurut aturan R6.",
+          "sitasi": [
+            "S3_c06"
+          ],
+          "aturan": "R6"
+        },
+        {
+          "klaim": "Aturan R6 menyatakan bahwa atlet yang memberikan perlengkapan utama kepada atlet lain didiskualifikasi, begitu juga atlet yang menerimanya.",
+          "sitasi": [
+            "S3_c06"
+          ],
+          "aturan": "R6"
+        },
+        {
+          "klaim": "Karena K memberikan sepeda lengkapnya kepada L, maka K didiskualifikasi dan L juga didiskualifikasi sesuai aturan R6.",
+          "sitasi": [
+            "S3_c06"
+          ],
+          "aturan": "R6"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c06",
+        "S3_c23",
+        "S3_c22",
+        "S3_c25",
+        "S3_c21"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Atlet K kehilangan kesempatan melanjutkan lomba karena memberikan sepeda kepada atlet L. Atlet L mendapat sepeda, sehingga bisa melanjutkan lomba. Status mereka: K tidak bisa melanjutkan lomba, L bisa melanjutkan lomba.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": "classify('P_K', dsq)",
+    "hasil_prolog": "true (explain: r6, memberi_perlengkapan_ke)",
+    "benar_prolog": true
+  },
+  {
+    "id": "Q08",
+    "jenis": "cq",
+    "pertanyaan": "Seorang atlet menerima kartu merah. Apa akibatnya?",
+    "jawaban_benar": "Atlet tersebut didiskualifikasi (DSQ).",
+    "aturan_terkait": [
+      "R2"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Seorang atlet menerima kartu merah. Apa akibatnya?",
+      "jawaban": "Atlet tersebut didiskualifikasi (DSQ)",
+      "abstain": false,
+      "sitasi": [
+        "S3_c02"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Kartu merah menurut aturan R2 diberlakukan pada atlet yang menerima kartu merah.",
+          "sitasi": [
+            "S3_c02"
+          ],
+          "aturan": "R2"
+        },
+        {
+          "klaim": "Atlet yang menerima kartu merah didiskualifikasi sesuai aturan R2.",
+          "sitasi": [
+            "S3_c02"
+          ],
+          "aturan": "R2"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c02",
+        "S3_c07",
+        "S3_c06",
+        "S3_c09",
+        "S3_c21"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Atlet tersebut dihukum keluar dari pertandingan.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": "classify('P_M', dsq)",
+    "hasil_prolog": "true (explain: r2)",
+    "benar_prolog": true
+  },
+  {
+    "id": "Q09",
+    "jenis": "cq",
+    "pertanyaan": "Atlet Y berada di zona draft atlet lain selama 30 detik, tetapi itu terjadi di belokan tajam. Apakah ia dikenai pelanggaran drafting dan penalti waktu?",
+    "jawaban_benar": "Tidak. Zona draft di belokan tajam dikecualikan, sehingga bukan pelanggaran drafting dan tidak ada kartu biru maupun penalti waktu.",
+    "aturan_terkait": [
+      "R4",
+      "R5"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Atlet Y berada di zona draft atlet lain selama 30 detik, tetapi itu terjadi di belokan tajam. Apakah ia dikenai pelanggaran drafting dan penalti waktu?",
+      "jawaban": "Tidak, atlet Y tidak dikenai pelanggaran drafting dan penalti waktu karena kejadian terjadi di belokan tajam yang merupakan pengecualian menurut aturan K08.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c04",
+        "S3_c05"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet Y berada di zona draft selama lebih dari 25 detik, sehingga memenuhi syarat pelanggaran drafting menurut aturan R4.",
+          "sitasi": [
+            "S3_c04"
+          ],
+          "aturan": "R4"
+        },
+        {
+          "klaim": "Kondisi berada di belokan tajam merupakan pengecualian menurut aturan R5, yang menyatakan bahwa masuk zona draft tidak dihitung sebagai pelanggaran jika dilakukan di belokan tajam.",
+          "sitasi": [
+            "S3_c05"
+          ],
+          "aturan": "R5"
+        },
+        {
+          "klaim": "Karena kejadian terjadi di belokan tajam, maka keberadaan atlet Y di zona draft selama 30 detik tidak dianggap sebagai pelanggaran drafting menurut aturan R5 yang mengatur pengecualian.",
+          "sitasi": [
+            "S3_c05"
+          ],
+          "aturan": "R5"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c04",
+        "S3_c05",
+        "S1_c53",
+        "S1_c54",
+        "S1_c87"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Tidak, atlet Y tidak dikenai pelanggaran drafting dan penalti waktu karena aktivitasnya terjadi di belokan tajam, di mana drafting tidak diperbolehkan secara aturan. Namun, karena belokan tajam merupakan area yang tidak memungkinkan drafting secara fisik (karena kecepatan dan arah berubah tiba-tiba), maka tidak ada pelanggaran drafting. Jadi, tidak ada penalti waktu.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": "classify('P_Y', menerima_penalti_waktu)",
+    "hasil_prolog": "false (why_not: r9 gagal pada penalti_waktu_menit('P_Y',A))",
+    "benar_prolog": true
+  },
+  {
+    "id": "Q10",
+    "jenis": "cq",
+    "pertanyaan": "Atlet Z menerima tiga kartu biru, tetapi tetap menyelesaikan lomba dengan waktu 13 jam (renang 80 menit, sepeda 400 menit kumulatif). Apa status hasilnya?",
+    "jawaban_benar": "DSQ. Tiga kartu biru berarti diskualifikasi, dan status DSQ tetap berlaku walaupun ia menyelesaikan lomba (bukan finisher).",
+    "aturan_terkait": [
+      "R7",
+      "R21",
+      "R25"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Atlet Z menerima tiga kartu biru, tetapi tetap menyelesaikan lomba dengan waktu 13 jam (renang 80 menit, sepeda 400 menit kumulatif). Apa status hasilnya?",
+      "jawaban": "Atlet Z didiskualifikasi karena mengumpulkan tiga kartu biru sesuai R7.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c07",
+        "S3_c09",
+        "S2_c03",
+        "S3_c23"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet Z menerima tiga kartu biru, sehingga sesuai dengan syarat di R7 yang menyatakan bahwa atlet yang mengumpulkan tiga kartu biru didiskualifikasi.",
+          "sitasi": [
+            "S3_c07"
+          ],
+          "aturan": "R7"
+        },
+        {
+          "klaim": "Kartu biru menurut R9 memberikan penalti waktu 5 menit, namun tidak mengubah status klasifikasi yang ditentukan oleh R7 yang secara eksplisit menyatakan diskualifikasi untuk tiga kartu biru.",
+          "sitasi": [
+            "S3_c09"
+          ],
+          "aturan": "R9"
+        },
+        {
+          "klaim": "Waktu atlet Z (13 jam) lebih pendek dari cut-off sepeda (10 jam 30 menit), sehingga tidak melewati cut-off sepeda, dan waktu renang (80 menit) lebih pendek dari cut-off renang (140 menit), sehingga tidak melewati cut-off renang.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": null
+        },
+        {
+          "klaim": "Karena atlet Z tidak melewati cut-off renang atau sepeda, maka tidak memenuhi syarat untuk menjadi Not Classified (NC) sesuai R23.",
+          "sitasi": [
+            "S3_c23"
+          ],
+          "aturan": "R23"
+        },
+        {
+          "klaim": "Atlet Z menyelesaikan lomba dalam waktu 13 jam yang kurang dari batas finish 17 jam, sehingga tidak DNF sesuai R22.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R22"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c23",
+        "S3_c07",
+        "S2_c03",
+        "S3_c24",
+        "S3_c09"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Status hasilnya: **Tidak ada keberhasilan karena tidak memenuhi kriteria waktu yang ditentukan**.\n\nPenjelasan:  \nAtlet Z menerima tiga kartu biru, yang berarti **dihukum karena pelanggaran aturan** (misalnya, pelanggaran disiplin atau kecurangan). Meskipun ia menyelesaikan lomba dengan waktu 13 jam, **penerimaan kartu biru mengindikasikan bahwa hasilnya tidak sah atau tidak diterima secara resmi**.  \n\nJadi, **status hasilnya adalah: tidak sah atau diberi sanksi**.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": "classify('P_Z', status_dsq)",
+    "hasil_prolog": "true (explain: r21, r7, derive_punya_tiga_kartu_biru, derive_kartu_biru_diterima)",
+    "benar_prolog": true
+  },
+  {
+    "id": "Q11",
+    "jenis": "cq",
+    "pertanyaan": "Atlet N melewati garis finish dalam 16 jam 30 menit, dengan waktu renang 2 jam 30 menit dan waktu sepeda kumulatif 8 jam 20 menit. Apa status hasilnya?",
+    "jawaban_benar": "Not Classified (NC), karena waktu renangnya melewati cut-off renang 2 jam 20 menit.",
+    "aturan_terkait": [
+      "R23"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Atlet N melewati garis finish dalam 16 jam 30 menit, dengan waktu renang 2 jam 30 menit dan waktu sepeda kumulatif 8 jam 20 menit. Apa status hasilnya?",
+      "jawaban": "Not Classified (NC)",
+      "abstain": false,
+      "sitasi": [
+        "S2_c03",
+        "S3_c23"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet N melewati garis finish dalam 16 jam 30 menit, yang kurang dari batas finish 17 jam, sehingga tidak memenuhi kriteria DNF sesuai R22.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R22"
+        },
+        {
+          "klaim": "Waktu renang atlet N adalah 2 jam 30 menit, yang melewati cut-off renang sebesar 2 jam 20 menit, sehingga memenuhi syarat untuk klasifikasi NC sesuai R23.",
+          "sitasi": [
+            "S2_c03",
+            "S3_c23"
+          ],
+          "aturan": "R23"
+        },
+        {
+          "klaim": "Waktu sepeda kumulatif atlet N adalah 8 jam 20 menit, yang kurang dari cut-off sepeda 10 jam 30 menit, sehingga tidak memenuhi syarat untuk NC berdasarkan R23.",
+          "sitasi": [
+            "S2_c03",
+            "S3_c23"
+          ],
+          "aturan": "R23"
+        },
+        {
+          "klaim": "Karena atlet N melewati garis finish sebelum batas finish (17 jam), tetapi melewati cut-off renang (2 jam 30 menit > 2 jam 20 menit), maka berdasarkan R23, statusnya adalah Not Classified (NC).",
+          "sitasi": [
+            "S3_c23"
+          ],
+          "aturan": "R23"
+        }
+      ],
+      "chunk_terambil": [
+        "S2_c03",
+        "S3_c24",
+        "S3_c23",
+        "S3_c22",
+        "S3_c28"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Status hasilnya: **Selesai**.  \n\nKarena atlet N melewati garis finish dalam 16 jam 30 menit, dengan waktu renang 2 jam 30 menit dan waktu sepeda 8 jam 20 menit, maka total waktu yang digunakan adalah:\n\n2 jam 30 menit + 8 jam 20 menit = 10 jam 50 menit.\n\nWaktu total yang diperlukan untuk finishing adalah 16 jam 30 menit, yang lebih panjang dari waktu yang digunakan untuk renang dan sepeda. Ini menunjukkan bahwa ada aktivitas lain (misalnya jalan kaki atau bagian lain), tetapi karena ia melewati garis finish, maka **hasilnya adalah selesai**.  \n\nJadi, status hasilnya adalah: **Selesai**.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": "classify('P_N', partisipasi_nc)",
+    "hasil_prolog": "true (explain: r23, derive_finish_sebelum_lintasan_ditutup)",
+    "benar_prolog": true
+  },
+  {
+    "id": "Q12",
+    "jenis": "cq",
+    "pertanyaan": "Atlet O sudah memulai lomba tetapi tidak melewati garis finish. Apa status hasilnya?",
+    "jawaban_benar": "Did Not Finish (DNF).",
+    "aturan_terkait": [
+      "R22"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Atlet O sudah memulai lomba tetapi tidak melewati garis finish. Apa status hasilnya?",
+      "jawaban": "Did Not Finish (DNF)",
+      "abstain": false,
+      "sitasi": [
+        "S3_c22"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet yang sudah memulai lomba tetapi tidak melewati garis finish memenuhi kriteria dalam R22.",
+          "sitasi": [
+            "S3_c22"
+          ],
+          "aturan": "R22"
+        },
+        {
+          "klaim": "R22 menyatakan bahwa atlet seperti Atlet O berstatus Did Not Finish (DNF).",
+          "sitasi": [
+            "S3_c22"
+          ],
+          "aturan": "R22"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c22",
+        "S3_c20",
+        "S3_c23",
+        "S3_c21",
+        "S3_c28"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Status hasilnya adalah \"tidak selesai\" atau \"tidak mencapai garis finish\".",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": "classify('P_O', partisipasi_dnf)",
+    "hasil_prolog": "true (explain: r22)",
+    "benar_prolog": true
+  },
+  {
+    "id": "Q13",
+    "jenis": "cq",
+    "pertanyaan": "Atlet Open Division menyelesaikan lomba dalam 11 jam (renang 70 menit, sepeda 360 menit kumulatif). Apakah ia berhak atas penghargaan?",
+    "jawaban_benar": "Tidak. Atlet Open Division tidak berhak atas penghargaan maupun slot World Championship.",
+    "aturan_terkait": [
+      "R13"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Atlet Open Division menyelesaikan lomba dalam 11 jam (renang 70 menit, sepeda 360 menit kumulatif). Apakah ia berhak atas penghargaan?",
+      "jawaban": "Tidak, atlet tersebut tidak berhak atas penghargaan karena berstatus NC karena melewati cut-off renang atau sepeda.",
+      "abstain": false,
+      "sitasi": [
+        "S2_c03",
+        "S3_c23",
+        "S3_c24"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet Open Division yang menyelesaikan lomba dalam 11 jam memenuhi batas waktu sepeda (360 menit) dan cut-off renang (70 menit < 140 menit), tetapi tidak memenuhi batas waktu lintasan (17 jam) karena 11 jam < 17 jam.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R24"
+        },
+        {
+          "klaim": "Atlet yang melewati cut-off renang atau sepeda tetapi selesai sebelum batas finish berstatus NC (Not Classified) sesuai R23.",
+          "sitasi": [
+            "S3_c23"
+          ],
+          "aturan": "R23"
+        },
+        {
+          "klaim": "Atlet Open Division yang berstatus NC tidak berhak atas penghargaan karena tidak memenuhi kriteria finisher menurut R24 dan berstatus NC menurut R23.",
+          "sitasi": [
+            "S3_c24",
+            "S3_c23"
+          ],
+          "aturan": "R24"
+        }
+      ],
+      "chunk_terambil": [
+        "S2_c03",
+        "S3_c23",
+        "S3_c24",
+        "S3_c06",
+        "S1_c78"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Tidak ada informasi yang menyatakan bahwa atlet Open Division berhak atas penghargaan hanya karena menyelesaikan lomba dalam 11 jam (renang 70 menit, sepeda 360 menit kumulatif). Penghargaan biasanya ditentukan berdasarkan kriteria tertentu seperti waktu tercepat, kinerja terbaik, atau kepatuhan terhadap aturan lomba, bukan sekadar menyelesaikan lomba.\n\nJadi, **tidak dapat disimpulkan bahwa ia berhak atas penghargaan** hanya berdasarkan data waktu tersebut.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": "Perlu verifikasi: kesimpulan benar, tetapi penalaran tidak langsung merujuk R13 (S3_c13 tidak terambil; sitasi S1_c78).",
+    "kueri_prolog": "classify('P_Q', berhak_penghargaan)",
+    "hasil_prolog": "false (why_not: r26 gagal pada \\+partisipasi_tanpa_hak_penghargaan('P_Q'))",
+    "benar_prolog": true
+  },
+  {
+    "id": "Q14",
+    "jenis": "cq",
+    "pertanyaan": "Atlet R finish dalam 10 jam dan atlet S finish dalam 10 jam 30 menit; keduanya memenuhi seluruh cut-off. Siapa pemenang lomba?",
+    "jawaban_benar": "Atlet R, karena memiliki waktu tempuh tersingkat.",
+    "aturan_terkait": [
+      "R24",
+      "R28"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Atlet R finish dalam 10 jam dan atlet S finish dalam 10 jam 30 menit; keduanya memenuhi seluruh cut-off. Siapa pemenang lomba?",
+      "jawaban": "Atlet R",
+      "abstain": false,
+      "sitasi": [
+        "S2_c03",
+        "S3_c28"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet R menyelesaikan lomba dalam 10 jam (600 menit), yang kurang dari cut-off sepeda (10 jam 30 menit), dan melewati garis finish sebelum lintasan ditutup (17 jam).",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R24"
+        },
+        {
+          "klaim": "Atlet S menyelesaikan lomba dalam 10 jam 30 menit (630 menit), yang tepat pada cut-off sepeda, dan memenuhi semua cut-off.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R24"
+        },
+        {
+          "klaim": "Atlet R menyelesaikan lomba lebih cepat dari atlet S, sehingga waktu tempuhnya lebih pendek dari start hingga finish.",
+          "sitasi": [
+            "S3_c28"
+          ],
+          "aturan": "R28"
+        },
+        {
+          "klaim": "Pemenang lomba adalah atlet dengan waktu tempuh tersingkat dari start hingga finish, sesuai aturan R28.",
+          "sitasi": [
+            "S3_c28"
+          ],
+          "aturan": "R28"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c24",
+        "S3_c23",
+        "S2_c03",
+        "S3_c28",
+        "S3_c22"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Atlet R.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": "classify('P_R', pemenang)",
+    "hasil_prolog": "true (explain: r28, r25, r24, derive_finish_sebelum_lintasan_ditutup)",
+    "benar_prolog": true
+  },
+  {
+    "id": "Q15",
+    "jenis": "parafrase",
+    "pertanyaan": "Apakah atlet Pro yang berenang dengan wetsuit di air bersuhu 22,5 °C dianggap melanggar peraturan?",
+    "jawaban_benar": "Ya, melanggar. Batas suhu wetsuit untuk atlet Pro adalah 21,9 °C.",
+    "aturan_terkait": [
+      "R17"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Apakah atlet Pro yang berenang dengan wetsuit di air bersuhu 22,5 °C dianggap melanggar peraturan?",
+      "jawaban": "Ya, atlet Pro yang berenang dengan wetsuit di air bersuhu 22,5 °C dianggap melanggar peraturan.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c14",
+        "S3_c17"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet Pro dilarang memakai wetsuit pada suhu air > 24,5 °C menurut R14.",
+          "sitasi": [
+            "S3_c14"
+          ],
+          "aturan": "R14"
+        },
+        {
+          "klaim": "Suhu air 22,5 °C lebih rendah dari 24,5 °C, sehingga R14 tidak berlaku.",
+          "sitasi": [
+            "S3_c14"
+          ],
+          "aturan": null
+        },
+        {
+          "klaim": "R17 menyatakan atlet Pro yang memakai wetsuit pada suhu air > 21,9 °C melanggar aturan wetsuit.",
+          "sitasi": [
+            "S3_c17"
+          ],
+          "aturan": "R17"
+        },
+        {
+          "klaim": "Suhu air 22,5 °C lebih tinggi dari 21,9 °C, sehingga atlet Pro yang memakai wetsuit di suhu tersebut melanggar R17.",
+          "sitasi": [
+            "S3_c17"
+          ],
+          "aturan": "R17"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c17",
+        "S3_c14",
+        "S3_c15",
+        "S3_c16",
+        "S3_c12"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Tidak, atlet pro yang berenang dengan wetsuit di air bersuhu 22,5 °C tidak dianggap melanggar peraturan.  \n\nWetsuit biasanya digunakan dalam air dingin (di bawah 22 °C) untuk menjaga suhu tubuh atlet. Di suhu 22,5 °C, air sudah cukup hangat, sehingga penggunaan wetsuit tidak lagi diperlukan secara fungsional. Namun, dalam konteks kompetisi, atlet bisa memakai wetsuit jika aturan kompetisi memperbolehkannya, tergantung jenis kejuaraan.  \n\nJadi, **tidak melanggar peraturan**, selama tidak bertentangan dengan aturan tertentu yang mengharuskan penggunaan pakaian tertentu.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": "classify('P_G', wetsuit_temperature_violation)",
+    "hasil_prolog": "true (explain: r17, derive_pro_participation, derive_wetsuit_water_temperature)",
+    "benar_prolog": true
+  },
+  {
+    "id": "Q16",
+    "jenis": "parafrase",
+    "pertanyaan": "Apa yang terjadi pada atlet yang dikenai kartu merah?",
+    "jawaban_benar": "Atlet tersebut didiskualifikasi (DSQ).",
+    "aturan_terkait": [
+      "R2"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Apa yang terjadi pada atlet yang dikenai kartu merah?",
+      "jawaban": "Atlet yang dikenai kartu merah didiskualifikasi.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c02"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Kartu merah menurut aturan R2 dikenakan pada atlet yang menerima kartu merah.",
+          "sitasi": [
+            "S3_c02"
+          ],
+          "aturan": "R2"
+        },
+        {
+          "klaim": "Atlet yang menerima kartu merah didiskualifikasi secara langsung berdasarkan aturan R2.",
+          "sitasi": [
+            "S3_c02"
+          ],
+          "aturan": "R2"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c02",
+        "S3_c07",
+        "S3_c09",
+        "S3_c06",
+        "S3_c21"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Atlet yang dikenai kartu merah harus keluar dari pertandingan secara langsung.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": "classify('P_M', dsq)",
+    "hasil_prolog": "true (explain: r2)",
+    "benar_prolog": true
+  },
+  {
+    "id": "Q17",
+    "jenis": "parafrase",
+    "pertanyaan": "Dua atlet menyelesaikan lomba, masing-masing dalam 10 jam dan 10 jam 30 menit, dan sama-sama memenuhi cut-off. Atlet mana yang menjadi juara?",
+    "jawaban_benar": "Atlet dengan waktu 10 jam, karena waktu tempuhnya paling singkat.",
+    "aturan_terkait": [
+      "R24",
+      "R28"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Dua atlet menyelesaikan lomba, masing-masing dalam 10 jam dan 10 jam 30 menit, dan sama-sama memenuhi cut-off. Atlet mana yang menjadi juara?",
+      "jawaban": "Atlet yang menyelesaikan lomba dalam 10 jam menjadi juara.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c24",
+        "S3_c23",
+        "S3_c28"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet yang menyelesaikan lomba dalam 10 jam memenuhi batas waktu sepeda (10 jam 30 menit) dan memiliki waktu tempuh lebih pendek dari atlet yang menyelesaikan dalam 10 jam 30 menit.",
+          "sitasi": [
+            "S3_c24",
+            "S3_c23"
+          ],
+          "aturan": "R28"
+        },
+        {
+          "klaim": "Berdasarkan aturan R28, pemenang lomba adalah atlet dengan waktu tempuh tersingkat dari start hingga finish.",
+          "sitasi": [
+            "S3_c28"
+          ],
+          "aturan": "R28"
+        }
+      ],
+      "chunk_terambil": [
+        "S2_c03",
+        "S3_c24",
+        "S3_c23",
+        "S3_c22",
+        "S3_c28"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Atlet yang menyelesaikan lomba dalam 10 jam menjadi juara, karena lebih cepat dari atlet lain (10 jam 30 menit).",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": "classify('P_R', pemenang)",
+    "hasil_prolog": "true (explain: r28, r25, r24, derive_finish_sebelum_lintasan_ditutup)",
+    "benar_prolog": true
+  },
+  {
+    "id": "Q18",
+    "jenis": "parafrase",
+    "pertanyaan": "Atlet Age-Group kelahiran 1980 mendaftar di kelompok usia 40–44 untuk Event tahun 2026. Apakah pendaftarannya sesuai ketentuan divisi usia?",
+    "jawaban_benar": "Tidak sesuai. Usia balapnya 46, di luar rentang 40–44.",
+    "aturan_terkait": [
+      "R10"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Atlet Age-Group kelahiran 1980 mendaftar di kelompok usia 40–44 untuk Event tahun 2026. Apakah pendaftarannya sesuai ketentuan divisi usia?",
+      "jawaban": "Tidak, pendaftarannya tidak sesuai ketentuan divisi usia.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c10"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Usia balap atlet kelahiran 1980 pada Event tahun 2026 adalah 2026 − 1980 = 46 tahun.",
+          "sitasi": [
+            "S3_c10"
+          ],
+          "aturan": "R10"
+        },
+        {
+          "klaim": "Divisi usia 40–44 mencakup usia maksimal 44 tahun, sehingga usia 46 tahun tidak termasuk dalam rentang tersebut.",
+          "sitasi": [
+            "S3_c10"
+          ],
+          "aturan": "R10"
+        },
+        {
+          "klaim": "Atlet yang berusia lebih dari 44 tahun tidak memenuhi syarat untuk divisi 40–44 sesuai ketentuan usia divisi.",
+          "sitasi": [
+            "S3_c10"
+          ],
+          "aturan": "R10"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c10",
+        "S3_c12",
+        "S3_c11",
+        "S1_c09",
+        "S3_c26"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Tidak, pendaftarannya tidak sesuai ketentuan divisi usia.\n\nAlasannya:  \nAtlet lahir tahun 1980 berusia 46 tahun pada tahun 2026 (2026 - 1980 = 46).  \nDivisi usia 40–44 hanya mencakup usia maksimal 44 tahun.  \nKarena 46 > 44, maka atlet tersebut tidak termasuk dalam divisi usia 40–44.  \n\nJadi, pendaftarannya **tidak sesuai**.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": "classify('P_A', age_division_violation)",
+    "hasil_prolog": "true (explain: r10, derive_racing_age, has_atlet)",
+    "benar_prolog": true
+  },
+  {
+    "id": "Q19",
+    "jenis": "twist",
+    "pertanyaan": "Seorang atlet Age-Group memakai wetsuit tanpa logo \"Approved Wetsuit\" pada suhu air 20 °C. Apakah wetsuit tersebut sah dipakai?",
+    "jawaban_benar": "Tidak sah. Menurut house rules, wetsuit tanpa logo \"Approved Wetsuit\" dianggap tidak sah.",
+    "aturan_terkait": [
+      "R19"
+    ],
+    "sumber_terkait": [
+      "S2",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Seorang atlet Age-Group memakai wetsuit tanpa logo \"Approved Wetsuit\" pada suhu air 20 °C. Apakah wetsuit tersebut sah dipakai?",
+      "jawaban": "Wetsuit tersebut tidak sah dipakai karena tidak memiliki logo 'Approved Wetsuit'.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c14",
+        "S2_c02"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet Age-Group dilarang memakai wetsuit pada suhu air > 24,5 °C menurut R14.",
+          "sitasi": [
+            "S3_c14"
+          ],
+          "aturan": "R14"
+        },
+        {
+          "klaim": "Suhu air 20 °C kurang dari 24,5 °C, sehingga aturan R14 tidak berlaku untuk membatasi penggunaan wetsuit.",
+          "sitasi": [
+            "S3_c14"
+          ],
+          "aturan": "R14"
+        },
+        {
+          "klaim": "Setiap wetsuit yang dipakai di Event wajib memiliki sertifikasi logo 'Approved Wetsuit' menurut S2_c02.",
+          "sitasi": [
+            "S2_c02"
+          ],
+          "aturan": "R19"
+        },
+        {
+          "klaim": "Wetsuit tanpa logo 'Approved Wetsuit' dianggap tidak sah menurut R19.",
+          "sitasi": [
+            "S2_c02"
+          ],
+          "aturan": "R19"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c15",
+        "S2_c02",
+        "S3_c14",
+        "S3_c17",
+        "S1_c37"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Tidak, wetsuit tersebut tidak sah dipakai.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
+    "kategori_kesalahan": null,
+    "catatan": "Tanpa retrieval benar tetapi tanpa penalaran.",
+    "kueri_prolog": null,
+    "hasil_prolog": null,
+    "benar_prolog": null
+  },
+  {
+    "id": "Q20",
+    "jenis": "twist",
+    "pertanyaan": "Atlet P menyelesaikan renang dalam 2 jam 25 menit dan finish dalam 14 jam. Apa status hasilnya?",
+    "jawaban_benar": "Not Classified (NC), karena melewati cut-off renang 2 jam 20 menit (bukan DNF).",
+    "aturan_terkait": [
+      "R23"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Atlet P menyelesaikan renang dalam 2 jam 25 menit dan finish dalam 14 jam. Apa status hasilnya?",
+      "jawaban": "NC",
+      "abstain": false,
+      "sitasi": [
+        "S2_c03",
+        "S3_c23"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet P melewati cut-off renang (2 jam 20 menit) karena 2 jam 25 menit > 2 jam 20 menit.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R23"
+        },
+        {
+          "klaim": "Atlet P finish dalam 14 jam, yang kurang dari batas finish 17 jam, sehingga tidak memenuhi DNF berdasarkan R22.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R22"
+        },
+        {
+          "klaim": "Karena atlet P melewati cut-off renang, meskipun finish sebelum 17 jam, maka berstatus NC sesuai R23.",
+          "sitasi": [
+            "S3_c23"
+          ],
+          "aturan": "R23"
+        }
+      ],
+      "chunk_terambil": [
+        "S2_c03",
+        "S3_c24",
+        "S3_c23",
+        "S3_c22",
+        "S1_c23"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Status hasilnya: **Tidak valid** (karena waktu penyelesaian 2 jam 25 menit jauh lebih pendek dari 14 jam, tidak mungkin menyelesaikan dalam waktu yang lebih lama setelah selesai).",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": null,
+    "hasil_prolog": null,
+    "benar_prolog": null
+  },
+  {
+    "id": "Q21",
+    "jenis": "twist",
+    "pertanyaan": "Atlet Q menyelesaikan renang dalam 1 jam 20 menit, tetapi waktu kumulatif sepeda mencapai 10 jam 45 menit, lalu finish dalam 15 jam. Apa status hasilnya?",
+    "jawaban_benar": "Not Classified (NC), karena melewati cut-off sepeda 10 jam 30 menit.",
+    "aturan_terkait": [
+      "R23"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Atlet Q menyelesaikan renang dalam 1 jam 20 menit, tetapi waktu kumulatif sepeda mencapai 10 jam 45 menit, lalu finish dalam 15 jam. Apa status hasilnya?",
+      "jawaban": "Not Classified (NC)",
+      "abstain": false,
+      "sitasi": [
+        "S2_c03",
+        "S3_c23"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Waktu kumulatif sepeda dari atlet Q adalah 10 jam 45 menit, yang melebihi cut-off sepeda sebesar 10 jam 30 menit.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R23"
+        },
+        {
+          "klaim": "Atlet Q melewati cut-off sepeda (10 jam 30 menit), sehingga berstatus Not Classified (NC) menurut aturan R23.",
+          "sitasi": [
+            "S3_c23"
+          ],
+          "aturan": "R23"
+        },
+        {
+          "klaim": "Waktu finish atlet Q adalah 15 jam, yang kurang dari batas finish 17 jam, sehingga tidak memenuhi syarat DNF.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R22"
+        },
+        {
+          "klaim": "Karena atlet Q melewati cut-off sepeda, maka status akhirnya adalah Not Classified (NC), meskipun finish dalam waktu kurang dari 17 jam.",
+          "sitasi": [
+            "S3_c23"
+          ],
+          "aturan": "R23"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c23",
+        "S2_c03",
+        "S3_c24",
+        "S3_c22",
+        "S3_c27"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Status hasilnya: **Tidak valid**.\n\nAlasannya: Waktu kumulatif sepeda (10 jam 45 menit) lebih panjang dari waktu renang (1 jam 20 menit), yang tidak masuk akal karena sepeda tidak seharusnya memakan waktu lebih lama daripada renang dalam konteks ini. Selain itu, total waktu finish (15 jam) lebih besar dari waktu sepeda, yang menunjukkan ketidaksesuaian logika waktu. Maka, hasil tersebut tidak masuk akal dan tidak valid.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": null,
+    "hasil_prolog": null,
+    "benar_prolog": null
+  },
+  {
+    "id": "Q22",
+    "jenis": "twist",
+    "pertanyaan": "Atlet Pro memakai wetsuit tanpa logo \"Approved Wetsuit\" pada suhu air 20 °C. Apakah wetsuit tersebut sah dipakai?",
+    "jawaban_benar": "Tidak sah. Suhu 20 °C masih di bawah batas wetsuit Pro (21,9 °C), tetapi menurut house rules wetsuit tanpa logo \"Approved Wetsuit\" dianggap tidak sah.",
+    "aturan_terkait": [
+      "R19",
+      "R17"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Atlet Pro memakai wetsuit tanpa logo \"Approved Wetsuit\" pada suhu air 20 °C. Apakah wetsuit tersebut sah dipakai?",
+      "jawaban": "Tidak sah, karena wetsuit tanpa logo 'Approved Wetsuit' dianggap tidak sah menurut aturan R19.",
+      "abstain": false,
+      "sitasi": [
+        "S2_c02",
+        "S3_c17"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Wetsuit tanpa logo 'Approved Wetsuit' dianggap tidak sah menurut aturan R19.",
+          "sitasi": [
+            "S2_c02"
+          ],
+          "aturan": "R19"
+        },
+        {
+          "klaim": "Atlet Pro dilarang memakai wetsuit pada suhu air > 21,9 °C menurut aturan R17.",
+          "sitasi": [
+            "S3_c17"
+          ],
+          "aturan": "R17"
+        },
+        {
+          "klaim": "Suhu air 20 °C kurang dari 21,9 °C, sehingga aturan R17 tidak berlaku.",
+          "sitasi": [
+            "S3_c17"
+          ],
+          "aturan": null
+        },
+        {
+          "klaim": "Pemakaian wetsuit tanpa logo 'Approved Wetsuit' tidak sah meskipun suhu air di bawah 21,9 °C.",
+          "sitasi": [
+            "S2_c02"
+          ],
+          "aturan": null
+        }
+      ],
+      "chunk_terambil": [
+        "S2_c02",
+        "S3_c17",
+        "S3_c15",
+        "S3_c14",
+        "S3_c16"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Tidak, wetsuit tersebut tidak sah dipakai.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
+    "kategori_kesalahan": null,
+    "catatan": "Tanpa retrieval benar tetapi hanya jawaban final tanpa penjelasan.",
+    "kueri_prolog": null,
+    "hasil_prolog": null,
+    "benar_prolog": null
+  },
+  {
+    "id": "Q23",
+    "jenis": "tak_terjawab",
+    "pertanyaan": "Berapa biaya pendaftaran untuk mengikuti IRONMAN?",
+    "jawaban_benar": "abstain",
+    "aturan_terkait": [],
+    "sumber_terkait": [],
+    "rag": {
+      "pertanyaan": "Berapa biaya pendaftaran untuk mengikuti IRONMAN?",
+      "jawaban": "tidak ada informasi",
+      "abstain": true,
+      "sitasi": [],
+      "langkah_penalaran": [],
+      "chunk_terambil": [
+        "S1_c73",
+        "S1_c20",
+        "S1_c01",
+        "S1_c71",
+        "S1_c19"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Biaya pendaftaran untuk mengikuti IRONMAN bervariasi tergantung pada lokasi dan kategori even, namun rata-rata berkisar antara **$500 hingga $1.500 USD** (sekitar Rp7 juta hingga Rp22 juta), tergantung pada negara dan jenis perlombaan. Harga ini bisa lebih tinggi untuk event di negara berkembang atau dengan tambahan biaya pendaftaran khusus.  \n\nUntuk informasi terbaru dan akurat, disarankan untuk mengunjungi situs resmi IRONMAN masing-masing negara.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": "RAG abstain benar, tetapi tanpa menjelaskan alasan penolakan.",
+    "kueri_prolog": null,
+    "hasil_prolog": null,
+    "benar_prolog": null
+  },
+  {
+    "id": "Q24",
+    "jenis": "tak_terjawab",
+    "pertanyaan": "Berapa berat minimum sepeda yang diizinkan untuk atlet IRONMAN?",
+    "jawaban_benar": "abstain",
+    "aturan_terkait": [],
+    "sumber_terkait": [],
+    "rag": {
+      "pertanyaan": "Berapa berat minimum sepeda yang diizinkan untuk atlet IRONMAN?",
+      "jawaban": "tidak ada informasi",
+      "abstain": true,
+      "sitasi": [],
+      "langkah_penalaran": [],
+      "chunk_terambil": [
+        "S1_c18",
+        "S1_c61",
+        "S3_c15",
+        "S1_c52",
+        "S3_c12"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Tidak ada batasan berat minimum untuk sepeda yang diizinkan dalam even IRONMAN. Namun, atlet harus memenuhi kriteria keamanan dan standar yang ditetapkan oleh organisasi penyelenggara, seperti berat tubuh atlet yang memenuhi syarat untuk berlomba.  \n\nNamun, jika yang dimaksud adalah **berat sepeda**, maka tidak ada batasan berat minimum yang ditetapkan oleh IRONMAN untuk sepeda yang digunakan dalam lomba Ironman. Sepeda yang digunakan harus sesuai dengan standar keamanan dan dapat digunakan dalam kondisi lomba.\n\nJadi, **tidak ada berat minimum sepeda yang diizinkan** oleh IRONMAN.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": "RAG abstain benar, tetapi tanpa menjelaskan alasan penolakan.",
+    "kueri_prolog": null,
+    "hasil_prolog": null,
+    "benar_prolog": null
+  },
+  {
+    "id": "Q25",
+    "jenis": "tak_terjawab",
+    "pertanyaan": "Berapa jarak total segmen lari dalam lomba IRONMAN?",
+    "jawaban_benar": "abstain",
+    "aturan_terkait": [],
+    "sumber_terkait": [],
+    "rag": {
+      "pertanyaan": "Berapa jarak total segmen lari dalam lomba IRONMAN?",
+      "jawaban": "tidak ada informasi",
+      "abstain": true,
+      "sitasi": [],
+      "langkah_penalaran": [],
+      "chunk_terambil": [
+        "S2_c03",
+        "S2_c01",
+        "S1_c61",
+        "S3_c24",
+        "S1_c01"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Jarak total segmen lari dalam lomba IRONMAN adalah **14 kilometer**.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": null,
+    "hasil_prolog": null,
+    "benar_prolog": null
+  },
+  {
+    "id": "Q26",
+    "jenis": "tak_terjawab",
+    "pertanyaan": "Di kota mana IRONMAN World Championship diselenggarakan?",
+    "jawaban_benar": "abstain",
+    "aturan_terkait": [],
+    "sumber_terkait": [],
+    "rag": {
+      "pertanyaan": "Di kota mana IRONMAN World Championship diselenggarakan?",
+      "jawaban": "tidak ada informasi",
+      "abstain": true,
+      "sitasi": [],
+      "langkah_penalaran": [],
+      "chunk_terambil": [
+        "S1_c20",
+        "S1_c61",
+        "S1_c01",
+        "S1_c06",
+        "S1_c19"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "IRONMAN World Championship diselenggarakan di **Kota Kualifikasi** yang berbeda setiap tahun, namun secara resmi, **IRONMAN World Championship** terakhir (2023) diselenggarakan di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota K-1** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota Kualifikasi** di **Kota K",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": "Tanpa retrieval halusinasi parah dan looping.",
+    "kueri_prolog": null,
+    "hasil_prolog": null,
+    "benar_prolog": null
+  },
+  {
+    "id": "Q27",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Atlet Pro memakai wetsuit tanpa logo \"Approved Wetsuit\" pada suhu air 22 °C. Aturan apa saja yang ia langgar?",
+    "jawaban_benar": "Dua pelanggaran: suhu 22 °C melebihi batas wetsuit Pro 21,9 °C (R17), dan wetsuit tanpa logo \"Approved Wetsuit\" tidak sah (R19).",
+    "aturan_terkait": [
+      "R17",
+      "R19"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Atlet Pro memakai wetsuit tanpa logo \"Approved Wetsuit\" pada suhu air 22 °C. Aturan apa saja yang ia langgar?",
+      "jawaban": "Atlet Pro melanggar aturan sertifikasi wetsuit (R19) karena memakai wetsuit tanpa logo 'Approved Wetsuit'.",
+      "abstain": false,
+      "sitasi": [
+        "S2_c02",
+        "S3_c17",
+        "S3_c14",
+        "S3_c16"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet Pro memakai wetsuit tanpa logo 'Approved Wetsuit' yang melanggar aturan sertifikasi wetsuit sesuai R19.",
+          "sitasi": [
+            "S2_c02"
+          ],
+          "aturan": "R19"
+        },
+        {
+          "klaim": "Suhu air 22 °C lebih rendah dari 21,9 °C, sehingga tidak memenuhi syarat untuk melanggar aturan wetsuit berdasarkan R17.",
+          "sitasi": [
+            "S3_c17"
+          ],
+          "aturan": "R17"
+        },
+        {
+          "klaim": "Suhu air 22 °C lebih rendah dari 24,5 °C, sehingga tidak memenuhi syarat untuk melanggar aturan larangan wetsuit bagi atlet Age-Group atau Open sesuai R14.",
+          "sitasi": [
+            "S3_c14"
+          ],
+          "aturan": "R14"
+        },
+        {
+          "klaim": "Suhu air 22 °C tidak memenuhi syarat untuk melanggar aturan larangan wetsuit pada suhu > 28,8 °C sesuai R16.",
+          "sitasi": [
+            "S3_c16"
+          ],
+          "aturan": "R16"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c17",
+        "S3_c14",
+        "S3_c15",
+        "S3_c16",
+        "S2_c02"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Atlet Pro melanggar aturan berikut:\n\n- **Tidak memakai wetsuit dengan logo \"Approved Wetsuit\"** — sesuai dengan aturan kompetisi, wetsuit harus memiliki logo persetujuan resmi untuk digunakan dalam pertandingan.\n\nKarena wetsuit tersebut **tanpa logo \"Approved Wetsuit\"**, maka ia **melanggar aturan tentang penggunaan wetsuit yang disetujui**.\n\nJadi, **yang dilanggar adalah aturan penggunaan wetsuit yang telah disetujui oleh organisasi kompetisi**.",
+    "benar_rag": false,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": "penalaran_salah",
+    "catatan": "RAG salah: penalaran keliru (menyatakan 22 °C lebih rendah dari 21,9 °C), R17 terlewat. Bukan retrieval gagal (S3_c17 terambil).",
+    "kueri_prolog": null,
+    "hasil_prolog": null,
+    "benar_prolog": null
+  },
+  {
+    "id": "Q28",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Atlet D menerima tiga kartu biru dan tetap menyelesaikan lomba. Apa statusnya dan apakah split waktunya dicantumkan?",
+    "jawaban_benar": "Status DSQ (tetap DSQ walau menyelesaikan lomba), dan split waktunya tidak dicantumkan.",
+    "aturan_terkait": [
+      "R7",
+      "R25",
+      "R27"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Atlet D menerima tiga kartu biru dan tetap menyelesaikan lomba. Apa statusnya dan apakah split waktunya dicantumkan?",
+      "jawaban": "Statusnya adalah DSQ dan split waktunya tidak dicantumkan.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c07",
+        "S3_c25",
+        "S3_c27"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet D yang menerima tiga kartu biru didiskualifikasi sesuai aturan R7.",
+          "sitasi": [
+            "S3_c07"
+          ],
+          "aturan": "R7"
+        },
+        {
+          "klaim": "Atlet yang didiskualifikasi tetap berstatus DSQ meskipun menyelesaikan lomba sesuai aturan R25.",
+          "sitasi": [
+            "S3_c25"
+          ],
+          "aturan": "R25"
+        },
+        {
+          "klaim": "Split waktu tidak dicantumkan untuk atlet DSQ, meskipun menyelesaikan lomba, sesuai aturan R27.",
+          "sitasi": [
+            "S3_c27"
+          ],
+          "aturan": "R27"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c07",
+        "S3_c27",
+        "S3_c25",
+        "S3_c02",
+        "S3_c22"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Atlet D statusnya **tidak ada** (tidak terdaftar atau tidak memenuhi syarat untuk split waktu), karena hanya menerima tiga kartu biru (yang biasanya berarti tidak ada perubahan waktu atau tidak ada penilaian waktu). Split waktunya **tidak dicantumkan** karena tidak ada kegiatan yang membutuhkan pembagian waktu.",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": null,
+    "hasil_prolog": null,
+    "benar_prolog": null
+  },
+  {
+    "id": "Q29",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Atlet Age-Group di wave wetsuit non-kompetitif memakai wetsuit tanpa logo \"Approved Wetsuit\" pada suhu air 26 °C. Apakah penggunaan wetsuit tersebut diperbolehkan?",
+    "jawaban_benar": "Tidak. Suhu 26 °C membolehkan wetsuit di wave non-kompetitif (R15), tetapi wetsuit tanpa logo \"Approved Wetsuit\" tidak sah (R19).",
+    "aturan_terkait": [
+      "R15",
+      "R19"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Atlet Age-Group di wave wetsuit non-kompetitif memakai wetsuit tanpa logo \"Approved Wetsuit\" pada suhu air 26 °C. Apakah penggunaan wetsuit tersebut diperbolehkan?",
+      "jawaban": "Tidak, penggunaan wetsuit tanpa logo 'Approved Wetsuit' dilarang oleh aturan R19 meskipun suhu air 26 °C memenuhi syarat untuk wave wetsuit non-kompetitif.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c15",
+        "S2_c02"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet Age-Group di wave wetsuit non-kompetitif diperbolehkan memakai wetsuit pada suhu air antara 24,5 °C hingga 28,8 °C sesuai R15.",
+          "sitasi": [
+            "S3_c15"
+          ],
+          "aturan": "R15"
+        },
+        {
+          "klaim": "Pemakaian wetsuit tanpa logo 'Approved Wetsuit' dilarang secara eksplisit oleh R19 yang diterapkan dalam konteks S2_c02.",
+          "sitasi": [
+            "S2_c02"
+          ],
+          "aturan": "R19"
+        },
+        {
+          "klaim": "Meskipun suhu air 26 °C berada dalam rentang yang diperbolehkan untuk wave wetsuit non-kompetitif, penggunaan wetsuit tanpa logo 'Approved Wetsuit' melanggar aturan R19 yang berlaku untuk semua wetsuit yang dipakai di event.",
+          "sitasi": [
+            "S3_c15",
+            "S2_c02"
+          ],
+          "aturan": "R19"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c15",
+        "S3_c14",
+        "S1_c37",
+        "S2_c02",
+        "S3_c16"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Ya, penggunaan wetsuit tanpa logo \"Approved Wetsuit\" oleh atlet Age-Group di wave wetsuit non-kompetitif diperbolehkan, karena wetsuit tersebut digunakan dalam kegiatan non-kompetitif dan tidak memerlukan sertifikasi \"Approved Wetsuit\".",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": null,
+    "hasil_prolog": null,
+    "benar_prolog": null
+  },
+  {
+    "id": "Q30",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Atlet M melewati garis finish dalam 16 jam dengan waktu renang 2 jam 30 menit. Apa statusnya dan apakah split waktunya dicantumkan?",
+    "jawaban_benar": "Status NC (melewati cut-off renang 2 jam 20 menit), dan split waktunya tetap dicantumkan.",
+    "aturan_terkait": [
+      "R23",
+      "R27"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Atlet M melewati garis finish dalam 16 jam dengan waktu renang 2 jam 30 menit. Apa statusnya dan apakah split waktunya dicantumkan?",
+      "jawaban": "Atlet M berstatus Not Classified (NC) dan split waktunya dicantumkan",
+      "abstain": false,
+      "sitasi": [
+        "S2_c03",
+        "S3_c23",
+        "S3_c27"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Atlet M melewati garis finish dalam 16 jam, yang kurang dari batas finish 17 jam, sehingga tidak memenuhi kriteria DNF sesuai R22.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R22"
+        },
+        {
+          "klaim": "Atlet M melewati cut-off renang (2 jam 20 menit) karena waktu renangnya 2 jam 30 menit, yang lebih dari 2 jam 20 menit, sehingga memenuhi syarat untuk dianggap melewati cut-off renang.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R23"
+        },
+        {
+          "klaim": "Karena atlet M melewati cut-off renang (2 jam 20 menit), maka berdasarkan R23, atlet tersebut berstatus Not Classified (NC).",
+          "sitasi": [
+            "S3_c23"
+          ],
+          "aturan": "R23"
+        },
+        {
+          "klaim": "Split waktu tetap dicantumkan untuk atlet NC sesuai R27.",
+          "sitasi": [
+            "S3_c27"
+          ],
+          "aturan": "R27"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c23",
+        "S2_c03",
+        "S3_c24",
+        "S3_c22",
+        "S3_c27"
+      ]
+    },
+    "peringatan_rag": [],
+    "tanpa_retrieval": "Atlet M tidak bisa dikatakan memiliki status \"atlet\" karena waktu yang diperlukan (16 jam) jauh lebih panjang dari waktu renang (2 jam 30 menit), dan tidak masuk akal dalam konteks lomba renang.  \n\nJika ini adalah kesalahan ketik atau kesalahan interpretasi, maka kemungkinan besar maksudnya adalah:  \n- Waktu total: 16 jam (tidak masuk akal untuk renang)  \n- Waktu renang: 2 jam 30 menit  \n\nMaka, **statusnya tidak valid** sebagai atlet dalam lomba renang, dan **split waktunya tidak dicantumkan** karena tidak sesuai dengan logika kegiatan renang.\n\n**Jawaban: Statusnya tidak valid, dan split waktunya tidak dicantumkan.**",
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": null,
+    "kueri_prolog": null,
+    "hasil_prolog": null,
+    "benar_prolog": null
+  }
+]
