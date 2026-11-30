@@ -45,7 +45,6 @@ def _simpan_cache(cache):
         json.dump(cache, f)
 
 
-# Embedding chunk dengan cache di indeks/ (kunci = hash model + teks).
 def embedding_chunk(chunks):
     cache = _muat_cache()
     kurang = [c for c in chunks if _hash(c["teks"]) not in cache]
@@ -89,7 +88,7 @@ def _peringkat(skor):
     return {i: r for r, i in enumerate(urutan, start=1)}
 
 
-# List (skor_rrf, skor_dense, chunk) terurut menurun.
+# List (skor_rrf, skor_dense, chunk).
 def skor_retrieval(pertanyaan, chunks):
     if not chunks:
         return []
@@ -179,7 +178,7 @@ def _parse_json(teks):
     return None
 
 
-# Normalisasi ID aturan ke R1-R29, selain itu None.
+# Normalisasi ID aturan ke R1-R29.
 def _normalisasi_aturan(nilai):
     if not isinstance(nilai, str):
         return None
@@ -198,7 +197,7 @@ def _sebagai_bool(nilai):
     return bool(nilai)
 
 
-# Validasi sitasi dan ID aturan; jawaban tanpa sitasi valid menjadi abstain.
+# Validasi sitasi dan ID aturan, tanpa sitasi abstain.
 def validasi_jawaban(data, chunk_terambil):
     if not isinstance(data, dict):
         return {"jawaban": ALASAN_ABSTAIN_BAWAAN, "abstain": True, "sitasi": [], "langkah_penalaran": []}
@@ -238,7 +237,6 @@ def validasi_jawaban(data, chunk_terambil):
     return {"jawaban": jawaban, "abstain": False, "sitasi": sitasi, "langkah_penalaran": langkah_bersih}
 
 
-# Hasilkan jawaban, abstain, sitasi, dan langkah_penalaran dari chunk terambil.
 def buat_jawaban(pertanyaan, chunk_terambil):
     if not chunk_terambil:
         return validasi_jawaban(None, chunk_terambil)

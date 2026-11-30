@@ -1,17 +1,4 @@
-"""Eksperimen 1 (sistem Prolog M1): jalankan pertanyaan cq + parafrase sebagai kueri classify/2.
-
-Setiap pertanyaan diterjemahkan manual menjadi (1) daftar fakta triple yang sesuai
-dengan skenario di teks pertanyaan dan (2) satu kueri utama classify(Individu, Kelas)
-plus kueri tambahan opsional. Setiap pertanyaan dijalankan di proses swipl BARU
-(state terisolasi; hanya kb.pl M1 yang dimuat, abox.pl tidak), lalu hasilnya ditulis ke
-eval/prolog_hasil.json.
-
-Pemakaian:
-    python src/prolog_eval.py [--kb PATH_KB_PL] [--swipl swipl] [--keluaran eval/prolog_hasil.json]
-
-Default KB: ../m1p2/ironman-ontology-part2/src/kb.pl relatif terhadap folder tubes
-(bisa juga diatur lewat env var M1_KB).
-"""
+# run : python src/prolog_eval.py --kb "PATH_KE_KB_PL"
 import argparse
 import json
 import os
@@ -25,10 +12,6 @@ KB_DEFAULT = Path(os.environ.get(
     "M1_KB", AKAR.parent.parent / "m1p2" / "ironman-ontology-part2" / "src" / "kb.pl"))
 KELUARAN_DEFAULT = AKAR / "eval" / "prolog_hasil.json"
 
-# Fakta ditulis seperti test/cq.json M1: string yang terbaca sebagai term Prolog ground
-# ("30", "true", "date(...)", "[...]") dipakai sebagai term; selain itu dipakai sebagai atom.
-
-# --- skenario fakta (diambil dari test/cq.json M1, disesuaikan dengan teks pertanyaan) ---
 F_UMUR = [  # Q01, Q18: Age-Group, lahir 1980, Event 2026, divisi 40-44 (CQ1_A)
     ["P_A", "rdf_type", "PartisipasiAgeGroup"], ["P_A", "hasAtlet", "Atlet_A"],
     ["Atlet_A", "hasTahunLahir", "1980"], ["P_A", "inLomba", "Event2026"],
@@ -218,13 +201,12 @@ def jalankan_kasus(kasus, kb, swipl, tmpdir):
     baris = [b for b in proses.stdout.splitlines() if b.strip().startswith("[")]
     hasil = json.loads(baris[-1])
     for q, r in zip(semua, hasil):
-        # json_write_dict menulis true/false sebagai boolean JSON; error sebagai string "error"
         r["sesuai"] = (r["hasil"] is q["harapan"])
     return semua, hasil
 
 
 def main():
-    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap = argparse.ArgumentParser(description="Eksperimen Prolog M1 untuk pertanyaan CQ dan parafrase")
     ap.add_argument("--kb", default=str(KB_DEFAULT))
     ap.add_argument("--swipl", default="swipl")
     ap.add_argument("--keluaran", default=str(KELUARAN_DEFAULT))

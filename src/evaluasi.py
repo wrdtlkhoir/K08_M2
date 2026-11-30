@@ -52,7 +52,7 @@ def main():
             "benar_tanpa_retrieval": lama.get("benar_tanpa_retrieval"),
             "kategori_kesalahan": lama.get("kategori_kesalahan"),
             "catatan": lama.get("catatan"),
-            # Hasil Prolog (cq dan parafrase), diisi manual
+            # Hasil Prolog
             "kueri_prolog": lama.get("kueri_prolog"),
             "hasil_prolog": lama.get("hasil_prolog"),
             "benar_prolog": lama.get("benar_prolog"),

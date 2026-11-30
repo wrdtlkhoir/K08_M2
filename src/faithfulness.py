@@ -1,11 +1,5 @@
-"""Uji faithfulness: jalankan ulang jawaban RAG yang benar dengan seluruh chunk sitasinya dikecualikan.
+# Uji faithfulness: menjalankan ulang jawaban RAG yang benar dengan seluruh chunk sitasinya dikecualikan.
 
-Jika jawaban berubah atau sistem abstain, sitasi tersebut memang dipakai. Jika jawaban tetap sama,
-sitasi patut dicurigai hanya tempelan (atau model sudah tahu dari pengetahuan umum).
-
-Penentuan akhir `sitasi_terbukti_dipakai` dilakukan manual oleh kelompok. Skrip hanya mengisi
-`usulan_otomatis`; nilai manual yang sudah ada di eval/faithfulness.json dipertahankan.
-"""
 import argparse
 import json
 import re

@@ -8,7 +8,7 @@ import config
 POLA_ID_CHUNK = re.compile(r"^S\d+_c\d+$")
 POLA_KODE_SUMBER = re.compile(r"^(S\d+)_")
 
-# Panjang maksimal chunk (karakter); section yang lebih panjang dipecah per butir.
+# Panjang maksimal chunk (karakter).
 MAKS_KARAKTER = 1200
 
 # Header halaman, penanda lampiran, dan daftar isi S1 yang dibuang.
@@ -78,7 +78,6 @@ def _chunk_s1(teks):
         m_art, m_sec, m_app = POLA_ARTICLE.match(s), POLA_SECTION.match(s), POLA_APPENDIX.match(s)
         m_sub = POLA_SUBAPPENDIX.match(s) and judul and judul.startswith("Appendix A")
         if m_art or m_sec or m_app or m_sub:
-            # Judul Article yang terpotong ke baris berikutnya
             if m_sec and judul == article and isi and len(" ".join(isi)) < 150:
                 article = f"{article} {' '.join(isi)}"
                 isi = []
@@ -103,7 +102,6 @@ def _chunk_s1(teks):
 
     chunks = []
     for judul, isi in blok:
-        # Tabel Appendix A tidak memakai butir, jadi dipecah per baris
         unit = isi if judul.startswith("Appendix A") else _pecah_unit(isi)
         chunks.extend(_kemas(f"S1 {judul}", unit))
     return chunks
@@ -123,7 +121,7 @@ def _chunk_s2(teks):
     return [f"[S2 House Rules Kelompok K08] {_rapikan_tabel_s2(b)}" for b in bagian if b]
 
 
-# Ubah baris tabel S2 menjadi kalimat, mis. "... = 17 jam (1020 menit), dipakai oleh R22".
+# Ubah baris tabel S2 menjadi kalimat.
 def _rapikan_tabel_s2(teks):
     teks = teks.replace("Batas waktu Nilai Dalam menit Dipakai oleh ", "")
     return re.sub(
@@ -133,7 +131,7 @@ def _rapikan_tabel_s2(teks):
     )
 
 
-# S3: satu chunk per aturan, sehingga S3_cNN = RNN.
+# S3: satu chunk per aturan.
 def _chunk_s3(teks):
     chunks = {}
     for b in teks.splitlines():
@@ -146,7 +144,7 @@ def _chunk_s3(teks):
     return [chunks[n] for n in nomor]
 
 
-# Sumber tambahan (S4 dst.): per paragraf.
+# Sumber tambahan: per paragraf.
 def _chunk_umum(teks):
     paragraf = [_rapikan(p.splitlines()) for p in re.split(r"\n\s*\n", teks)]
     return _kemas("Sumber tambahan", [p for p in paragraf if p])
@@ -158,7 +156,7 @@ def _baca_berkas(path):
     return path.read_text(encoding="utf-8")
 
 
-# Baca data/sumber dan pecah menjadi chunk {id, sumber, teks} dengan ID stabil.
+# Baca sumber dan pecah menjadi chunk {id, sumber, teks}.
 def bangun_chunk(path_sumber):
     path_sumber = Path(path_sumber)
     berkas = sorted(

@@ -1,8 +1,3 @@
-"""Ringkasan hasil: tabel akurasi tiga sistem per jenis, jumlah kategori kesalahan, dan penanda otomatis.
-
-Hanya membaca eval/hasil_evaluasi.json yang sudah dinilai manual (benar_rag, benar_tanpa_retrieval,
-benar_prolog, kategori_kesalahan). Penanda otomatis hanya membantu menelusuri, bukan penilaian.
-"""
 import json
 from collections import Counter, OrderedDict
 
@@ -34,7 +29,6 @@ def tabel_akurasi(hasil):
 
 
 def penanda_otomatis(h):
-    """Petunjuk untuk analisis kesalahan RAG; keputusan akhir tetap manual."""
     rag = h["rag"]
     petunjuk = []
     terambil = set(rag["chunk_terambil"])
