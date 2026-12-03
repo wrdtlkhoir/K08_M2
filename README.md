@@ -78,5 +78,5 @@ contoh/               contoh format chunk dari starter kit
 | | |
 | --- | --- |
 | Kelompok | 08 |
-| Anggota | Wardatul Khoiroh (13523001), Henry Filberto Shenelo (13523108), Mahesa Fadhillah Andre (13523140) |
-| Video | Tautan belum dicantumkan |
+| Anggota | Wardatul Khoiroh (13523001)<br> Henry Filberto Shenelo (13523108)<br> Mahesa Fadhillah Andre (13523140) |
+| Video | https://drive.google.com/file/d/11usO5TyZOWC8NNvqCvbKpOMP5XN9X_bb/view?usp=drive_link |
