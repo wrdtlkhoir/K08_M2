@@ -1,30 +1,5 @@
 [
   {
-    "id": "Q01",
-    "pertanyaan": "Seorang atlet Age-Group lahir tahun 1980 dan mengikuti Event tahun 2026 di divisi usia 40–44. Apakah ia melanggar aturan divisi usia?",
-    "sitasi_awal": [
-      "S3_c10",
-      "S1_c09"
-    ],
-    "jawaban_awal": "Ya, ia melanggar aturan divisi usia karena usia balapnya 46 tahun, yang tidak termasuk dalam rentang divisi 40–44.",
-    "jawaban_setelah": "Tidak, ia tidak melanggar aturan divisi usia.",
-    "abstain_setelah": false,
-    "sitasi_setelah": [
-      "S3_c11"
-    ],
-    "chunk_terambil_setelah": [
-      "S3_c11",
-      "S3_c12",
-      "S3_c26",
-      "S3_c15",
-      "S3_c14"
-    ],
-    "peringatan": [],
-    "usulan_otomatis": "cek_manual",
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
-  },
-  {
     "id": "Q02",
     "pertanyaan": "Atlet Age-Group yang berada di wave kompetitif memakai wetsuit pada suhu air 26,5 °C. Apakah ini pelanggaran aturan wetsuit?",
     "sitasi_awal": [
@@ -50,35 +25,6 @@
     "usulan_otomatis": "cek_manual",
     "sitasi_terbukti_dipakai": true,
     "catatan": "Jawaban berbalik dari Ya ke Tidak setelah S3_c14, S1_c37, S3_c15 dikecualikan."
-  },
-  {
-    "id": "Q03",
-    "pertanyaan": "Atlet Pro memakai wetsuit pada suhu air 22,5 °C. Apakah ia melanggar aturan wetsuit?",
-    "sitasi_awal": [
-      "S3_c17",
-      "S1_c37"
-    ],
-    "jawaban_awal": "Ya, atlet Pro melanggar aturan wetsuit.",
-    "jawaban_setelah": "Tidak, atlet Pro tidak melanggar aturan wetsuit karena aturan wetsuit wajib hanya berlaku di bawah suhu 16°C, dan suhu 22,5°C lebih tinggi dari batas tersebut.",
-    "abstain_setelah": false,
-    "sitasi_setelah": [
-      "S3_c12",
-      "S1_c38",
-      "S3_c14",
-      "S3_c16",
-      "S3_c15"
-    ],
-    "chunk_terambil_setelah": [
-      "S3_c14",
-      "S3_c16",
-      "S3_c15",
-      "S3_c12",
-      "S1_c38"
-    ],
-    "peringatan": [],
-    "usulan_otomatis": "cek_manual",
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
   },
   {
     "id": "Q04",
@@ -112,7 +58,7 @@
     "sitasi_awal": [
       "S3_c06"
     ],
-    "jawaban_awal": "Kedua atlet berstatus Disqualified (DSQ)",
+    "jawaban_awal": "Kedua atlet didiskualifikasi (DSQ).",
     "jawaban_setelah": "tidak ada informasi",
     "abstain_setelah": true,
     "sitasi_setelah": [],
@@ -129,39 +75,18 @@
     "catatan": "Sistem abstain setelah S3_c06 (R6) dikecualikan. Salinan aturan di S1 Appendix A (S1_c84) tidak terambil, jadi duplikasi tidak menyelamatkan jawaban di kasus ini."
   },
   {
-    "id": "Q08",
-    "pertanyaan": "Seorang atlet menerima kartu merah. Apa akibatnya?",
-    "sitasi_awal": [
-      "S3_c02"
-    ],
-    "jawaban_awal": "Atlet tersebut didiskualifikasi (DSQ)",
-    "jawaban_setelah": "tidak ada informasi",
-    "abstain_setelah": true,
-    "sitasi_setelah": [],
-    "chunk_terambil_setelah": [
-      "S3_c07",
-      "S3_c06",
-      "S3_c09",
-      "S3_c21",
-      "S3_c04"
-    ],
-    "peringatan": [],
-    "usulan_otomatis": true,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
-  },
-  {
     "id": "Q09",
     "pertanyaan": "Atlet Y berada di zona draft atlet lain selama 30 detik, tetapi itu terjadi di belokan tajam. Apakah ia dikenai pelanggaran drafting dan penalti waktu?",
     "sitasi_awal": [
       "S3_c04",
       "S3_c05"
     ],
-    "jawaban_awal": "Tidak, atlet Y tidak dikenai pelanggaran drafting dan penalti waktu karena kejadian terjadi di belokan tajam yang dikecualikan.",
-    "jawaban_setelah": "Tidak, atlet Y tidak dikenai pelanggaran drafting dan penalti waktu karena kejadian terjadi di belokan tajam yang merupakan kecuali yang diperbolehkan.",
+    "jawaban_awal": "Tidak, atlet Y tidak dikenai pelanggaran drafting dan penalti waktu karena kejadian terjadi di belokan tajam yang merupakan pengecualian menurut aturan K08.",
+    "jawaban_setelah": "Tidak, atlet Y tidak dikenai pelanggaran drafting dan penalti waktu karena kejadian terjadi di belokan tajam yang dikecualikan.",
     "abstain_setelah": false,
     "sitasi_setelah": [
       "S1_c54",
+      "S1_c53",
       "S1_c55"
     ],
     "chunk_terambil_setelah": [
@@ -177,233 +102,27 @@
     "catatan": "Jawaban tetap sama. Aturan yang sama ada di S1_c53/c54/c55 (salinan S1 dari R4/R5), jadi ambigu: redundansi korpus."
   },
   {
-    "id": "Q10",
-    "pertanyaan": "Atlet Z menerima tiga kartu biru, tetapi tetap menyelesaikan lomba dengan waktu 13 jam (renang 80 menit, sepeda 400 menit kumulatif). Apa status hasilnya?",
-    "sitasi_awal": [
-      "S3_c07",
-      "S3_c09",
-      "S2_c03",
-      "S3_c23"
-    ],
-    "jawaban_awal": "Not Classified (NC)",
-    "jawaban_setelah": "DSQ",
-    "abstain_setelah": false,
-    "sitasi_setelah": [
-      "S3_c06",
-      "S3_c25"
-    ],
-    "chunk_terambil_setelah": [
-      "S3_c24",
-      "S3_c25",
-      "S3_c22",
-      "S3_c28",
-      "S3_c06"
-    ],
-    "peringatan": [],
-    "usulan_otomatis": "cek_manual",
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
-  },
-  {
-    "id": "Q11",
-    "pertanyaan": "Atlet N melewati garis finish dalam 16 jam 30 menit, dengan waktu renang 2 jam 30 menit dan waktu sepeda kumulatif 8 jam 20 menit. Apa status hasilnya?",
-    "sitasi_awal": [
-      "S2_c03",
-      "S3_c23"
-    ],
-    "jawaban_awal": "Not Classified (NC)",
-    "jawaban_setelah": "Atlet N adalah finisher.",
-    "abstain_setelah": false,
-    "sitasi_setelah": [
-      "S3_c24",
-      "S3_c22"
-    ],
-    "chunk_terambil_setelah": [
-      "S3_c24",
-      "S3_c22",
-      "S3_c28",
-      "S1_c90",
-      "S1_c23"
-    ],
-    "peringatan": [],
-    "usulan_otomatis": "cek_manual",
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
-  },
-  {
-    "id": "Q12",
-    "pertanyaan": "Atlet O sudah memulai lomba tetapi tidak melewati garis finish. Apa status hasilnya?",
-    "sitasi_awal": [
-      "S3_c22"
-    ],
-    "jawaban_awal": "Did Not Finish (DNF)",
-    "jawaban_setelah": "Atlet O tidak melewati garis finish dan tidak memenuhi syarat sebagai finisher, sehingga status hasilnya tidak ditentukan oleh aturan yang ada, namun berdasarkan aturan R24, hanya atlet yang melewati garis finish dalam 17 jam dan memenuhi cut-off yang berstatus finisher.",
-    "abstain_setelah": false,
-    "sitasi_setelah": [
-      "S3_c24",
-      "S3_c21",
-      "S3_c23"
-    ],
-    "chunk_terambil_setelah": [
-      "S3_c20",
-      "S3_c23",
-      "S3_c21",
-      "S3_c28",
-      "S3_c24"
-    ],
-    "peringatan": [],
-    "usulan_otomatis": "cek_manual",
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
-  },
-  {
-    "id": "Q13",
-    "pertanyaan": "Atlet Open Division menyelesaikan lomba dalam 11 jam (renang 70 menit, sepeda 360 menit kumulatif). Apakah ia berhak atas penghargaan?",
-    "sitasi_awal": [
-      "S2_c03",
-      "S3_c23",
-      "S3_c24"
-    ],
-    "jawaban_awal": "Tidak, atlet tersebut tidak berhak atas penghargaan karena berstatus NC karena melewati cut-off sepeda.",
-    "jawaban_setelah": "Tidak, atlet Open Division tidak berhak atas penghargaan.",
-    "abstain_setelah": false,
-    "sitasi_setelah": [
-      "S3_c13",
-      "S1_c65"
-    ],
-    "chunk_terambil_setelah": [
-      "S3_c06",
-      "S1_c78",
-      "S3_c22",
-      "S3_c13",
-      "S1_c65"
-    ],
-    "peringatan": [],
-    "usulan_otomatis": "cek_manual",
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
-  },
-  {
     "id": "Q14",
     "pertanyaan": "Atlet R finish dalam 10 jam dan atlet S finish dalam 10 jam 30 menit; keduanya memenuhi seluruh cut-off. Siapa pemenang lomba?",
     "sitasi_awal": [
       "S2_c03",
-      "S3_c24",
       "S3_c28"
     ],
     "jawaban_awal": "Atlet R",
-    "jawaban_setelah": "Atlet R adalah pemenang lomba karena finish lebih cepat dan memenuhi semua cut-off.",
-    "abstain_setelah": false,
-    "sitasi_setelah": [
-      "S3_c23",
-      "S1_c23"
-    ],
-    "chunk_terambil_setelah": [
-      "S3_c23",
-      "S3_c22",
-      "S3_c06",
-      "S1_c23",
-      "S3_c27"
-    ],
-    "peringatan": [],
-    "usulan_otomatis": "cek_manual",
-    "sitasi_terbukti_dipakai": true,
-    "catatan": "Sistem abstain setelah S2_c03 dan S3_c28 dikecualikan."
-  },
-  {
-    "id": "Q15",
-    "pertanyaan": "Apakah atlet Pro yang berenang dengan wetsuit di air bersuhu 22,5 °C dianggap melanggar peraturan?",
-    "sitasi_awal": [
-      "S3_c14",
-      "S3_c17"
-    ],
-    "jawaban_awal": "Ya, atlet Pro yang berenang dengan wetsuit di air bersuhu 22,5 °C dianggap melanggar peraturan.",
-    "jawaban_setelah": "Tidak, atlet Pro yang berenang dengan wetsuit di air bersuhu 22,5 °C tidak dianggap melanggar peraturan karena batas suhu maksimal untuk atlet Pro adalah 21,9 °C, dan 22,5 °C melebihi batas tersebut.",
-    "abstain_setelah": false,
-    "sitasi_setelah": [
-      "S3_c12",
-      "S1_c37"
-    ],
-    "chunk_terambil_setelah": [
-      "S3_c16",
-      "S3_c15",
-      "S3_c12",
-      "S2_c02",
-      "S1_c37"
-    ],
-    "peringatan": [],
-    "usulan_otomatis": "cek_manual",
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
-  },
-  {
-    "id": "Q16",
-    "pertanyaan": "Apa yang terjadi pada atlet yang dikenai kartu merah?",
-    "sitasi_awal": [
-      "S3_c02"
-    ],
-    "jawaban_awal": "Atlet yang dikenai kartu merah didiskualifikasi.",
-    "jawaban_setelah": "tidak ada informasi",
-    "abstain_setelah": true,
-    "sitasi_setelah": [],
-    "chunk_terambil_setelah": [
-      "S3_c07",
-      "S3_c09",
-      "S3_c06",
-      "S3_c21",
-      "S3_c08"
-    ],
-    "peringatan": [],
-    "usulan_otomatis": true,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
-  },
-  {
-    "id": "Q17",
-    "pertanyaan": "Dua atlet menyelesaikan lomba, masing-masing dalam 10 jam dan 10 jam 30 menit, dan sama-sama memenuhi cut-off. Atlet mana yang menjadi juara?",
-    "sitasi_awal": [
-      "S2_c03",
-      "S3_c28"
-    ],
-    "jawaban_awal": "Atlet yang menyelesaikan lomba dalam 10 jam menjadi juara.",
-    "jawaban_setelah": "Tidak ada atlet yang menjadi juara karena tidak ada informasi tentang peringkat atau kriteria juara dalam konteks.",
+    "jawaban_setelah": "Keduanya adalah finisher, tetapi tidak ada informasi tentang perbandingan waktu total atau urutan selesai, sehingga tidak dapat ditentukan siapa pemenang.",
     "abstain_setelah": true,
     "sitasi_setelah": [],
     "chunk_terambil_setelah": [
       "S3_c23",
       "S3_c24",
       "S3_c22",
-      "S1_c23",
-      "S3_c25"
+      "S3_c06",
+      "S1_c23"
     ],
     "peringatan": [],
     "usulan_otomatis": true,
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
-  },
-  {
-    "id": "Q18",
-    "pertanyaan": "Atlet Age-Group kelahiran 1980 mendaftar di kelompok usia 40–44 untuk Event tahun 2026. Apakah pendaftarannya sesuai ketentuan divisi usia?",
-    "sitasi_awal": [
-      "S3_c10"
-    ],
-    "jawaban_awal": "Tidak, pendaftarannya tidak sesuai ketentuan divisi usia.",
-    "jawaban_setelah": "Tidak, pendaftarannya tidak sesuai ketentuan divisi usia karena usia atlet 46 tahun melebihi batas usia maksimal 44 tahun dalam divisi 40–44.",
-    "abstain_setelah": false,
-    "sitasi_setelah": [
-      "S1_c09"
-    ],
-    "chunk_terambil_setelah": [
-      "S3_c12",
-      "S3_c11",
-      "S1_c09",
-      "S3_c26",
-      "S3_c14"
-    ],
-    "peringatan": [],
-    "usulan_otomatis": "cek_manual",
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
+    "sitasi_terbukti_dipakai": true,
+    "catatan": "Sistem abstain setelah S2_c03 dan S3_c28 dikecualikan."
   },
   {
     "id": "Q19",
@@ -465,10 +184,11 @@
       "S3_c23"
     ],
     "jawaban_awal": "Not Classified (NC)",
-    "jawaban_setelah": "finisher",
+    "jawaban_setelah": "Atlet Q adalah finisher.",
     "abstain_setelah": false,
     "sitasi_setelah": [
-      "S3_c24"
+      "S3_c24",
+      "S3_c22"
     ],
     "chunk_terambil_setelah": [
       "S3_c24",
@@ -483,32 +203,6 @@
     "catatan": "Jawaban berubah dari NC ke finisher setelah S2_c03 dan S3_c23 dikecualikan."
   },
   {
-    "id": "Q22",
-    "pertanyaan": "Atlet Pro memakai wetsuit tanpa logo \"Approved Wetsuit\" pada suhu air 20 °C. Apakah wetsuit tersebut sah dipakai?",
-    "sitasi_awal": [
-      "S2_c02",
-      "S3_c17"
-    ],
-    "jawaban_awal": "Wetsuit tersebut tidak sah dipakai karena tidak memiliki logo \"Approved Wetsuit\" sesuai aturan R19.",
-    "jawaban_setelah": "Tidak, wetsuit tersebut tidak sah dipakai karena tidak memiliki sertifikasi logo 'Approved Wetsuit'.",
-    "abstain_setelah": false,
-    "sitasi_setelah": [
-      "S1_c37",
-      "S3_c19"
-    ],
-    "chunk_terambil_setelah": [
-      "S3_c15",
-      "S3_c14",
-      "S3_c16",
-      "S3_c19",
-      "S1_c37"
-    ],
-    "peringatan": [],
-    "usulan_otomatis": "cek_manual",
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
-  },
-  {
     "id": "Q28",
     "pertanyaan": "Atlet D menerima tiga kartu biru dan tetap menyelesaikan lomba. Apa statusnya dan apakah split waktunya dicantumkan?",
     "sitasi_awal": [
@@ -517,7 +211,7 @@
       "S3_c27"
     ],
     "jawaban_awal": "Statusnya adalah DSQ dan split waktunya tidak dicantumkan.",
-    "jawaban_setelah": "Status atlet D adalah Finish (F), dan split waktunya dicantumkan.",
+    "jawaban_setelah": "Statusnya adalah Finish (F) dan split waktunya dicantumkan.",
     "abstain_setelah": false,
     "sitasi_setelah": [
       "S3_c09",
@@ -544,8 +238,8 @@
       "S3_c15",
       "S2_c02"
     ],
-    "jawaban_awal": "Tidak, penggunaan wetsuit tanpa logo 'Approved Wetsuit' dilarang meskipun suhu air 26 °C memenuhi syarat untuk wave wetsuit non-kompetitif.",
-    "jawaban_setelah": "Tidak dapat ditentukan apakah penggunaan wetsuit tanpa logo 'Approved Wetsuit' di wave wetsuit non-kompetitif diperbolehkan karena tidak ada aturan yang menyebutkan kecuali untuk kasus tersebut.",
+    "jawaban_awal": "Tidak, penggunaan wetsuit tanpa logo 'Approved Wetsuit' dilarang oleh aturan R19 meskipun suhu air 26 °C memenuhi syarat untuk wave wetsuit non-kompetitif.",
+    "jawaban_setelah": "Tidak dapat ditentukan apakah penggunaan wetsuit tanpa logo 'Approved Wetsuit' di wave wetsuit non-kompetitif diperbolehkan karena tidak ada aturan yang secara eksplisit menyebutkan kebijakan tersebut.",
     "abstain_setelah": false,
     "sitasi_setelah": [
       "S1_c37",
@@ -564,33 +258,5 @@
     "usulan_otomatis": "cek_manual",
     "sitasi_terbukti_dipakai": true,
     "catatan": "Jawaban berubah dari 'tidak diperbolehkan' ke 'tidak dapat ditentukan' setelah S3_c15 dan S2_c02 dikecualikan."
-  },
-  {
-    "id": "Q30",
-    "pertanyaan": "Atlet M melewati garis finish dalam 16 jam dengan waktu renang 2 jam 30 menit. Apa statusnya dan apakah split waktunya dicantumkan?",
-    "sitasi_awal": [
-      "S2_c03",
-      "S3_c23",
-      "S3_c27"
-    ],
-    "jawaban_awal": "Atlet M berstatus Not Classified (NC) dan split waktunya dicantumkan",
-    "jawaban_setelah": "Atlet M adalah finisher dan split waktunya dicantumkan.",
-    "abstain_setelah": false,
-    "sitasi_setelah": [
-      "S3_c24",
-      "S3_c22",
-      "S3_c28"
-    ],
-    "chunk_terambil_setelah": [
-      "S3_c24",
-      "S3_c22",
-      "S3_c28",
-      "S1_c90",
-      "S1_c23"
-    ],
-    "peringatan": [],
-    "usulan_otomatis": "cek_manual",
-    "sitasi_terbukti_dipakai": null,
-    "catatan": null
   }
 ]
